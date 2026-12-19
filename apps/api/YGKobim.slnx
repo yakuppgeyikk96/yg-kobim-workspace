@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/YGKobim.Api/YGKobim.Api.csproj" />
+    <Project Path="src/YGKobim.Application/YGKobim.Application.csproj" />
+    <Project Path="src/YGKobim.Domain/YGKobim.Domain.csproj" />
+    <Project Path="src/YGKobim.Infrastructure/YGKobim.Infrastructure.csproj" />
+  </Folder>
+</Solution>

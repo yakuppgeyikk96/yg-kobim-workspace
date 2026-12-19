@@ -1,0 +1,25 @@
+{
+  "name": "yg-kobim-workspace",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "db:logs": "docker compose logs -f postgres",
+    "db:psql": "docker compose exec postgres sh -c 'psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"'",
+    "db:reset": "docker compose down -v && docker compose up -d --wait",
+    "db:migration:add": "dotnet ef migrations add --project apps/api/src/YGKobim.Infrastructure --startup-project apps/api/src/YGKobim.Api --output-dir Persistence/Migrations",
+    "db:migration:remove": "dotnet ef migrations remove --project apps/api/src/YGKobim.Infrastructure --startup-project apps/api/src/YGKobim.Api",
+    "db:migration:list": "dotnet ef migrations list --project apps/api/src/YGKobim.Infrastructure --startup-project apps/api/src/YGKobim.Api",
+    "db:migration:script": "dotnet ef migrations script --idempotent --project apps/api/src/YGKobim.Infrastructure --startup-project apps/api/src/YGKobim.Api",
+    "db:migrate": "dotnet ef database update --project apps/api/src/YGKobim.Infrastructure --startup-project apps/api/src/YGKobim.Api",
+    "api:dev": "dotnet watch --project apps/api/src/YGKobim.Api",
+    "api:run": "dotnet run --project apps/api/src/YGKobim.Api",
+    "api:build": "dotnet build apps/api/YGKobim.slnx",
+    "api:test": "dotnet test apps/api/YGKobim.slnx",
+    "api:format": "dotnet format apps/api/YGKobim.slnx"
+  }
+}
