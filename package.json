@@ -1,6 +1,7 @@
 {
   "name": "yg-kobim-workspace",
   "private": true,
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "build": "pnpm -r build",
     "dev": "pnpm -r --parallel dev",
@@ -20,6 +21,9 @@
     "api:run": "dotnet run --project apps/api/src/YGKobim.Api",
     "api:build": "dotnet build apps/api/YGKobim.slnx",
     "api:test": "dotnet test apps/api/YGKobim.slnx",
-    "api:format": "dotnet format apps/api/YGKobim.slnx"
+    "api:format": "dotnet format apps/api/YGKobim.slnx",
+    "web:dev": "pnpm --filter @kobim/web dev",
+    "web:build": "pnpm --filter @kobim/web build",
+    "web:lint": "pnpm --filter @kobim/web lint"
   }
 }
