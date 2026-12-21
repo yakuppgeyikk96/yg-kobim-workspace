@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using YGKobim.Domain.Locations;
+using YGKobim.Infrastructure.Persistence.Seed;
 
 namespace YGKobim.Infrastructure.Persistence.Configurations;
 
@@ -24,5 +25,7 @@ internal sealed class DistrictConfiguration : IEntityTypeConfiguration<District>
             .WithMany()
             .HasForeignKey(d => d.CityId)
             .OnDelete(DeleteBehavior.Restrict);
+
+        builder.HasData(DistrictSeed.Data);
     }
 }

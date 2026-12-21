@@ -542,6 +542,494 @@ namespace YGKobim.Infrastructure.Persistence.Migrations
                         .HasDatabaseName("ix_cities_slug");
 
                     b.ToTable("cities", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Adana",
+                            Slug = "adana"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Adıyaman",
+                            Slug = "adiyaman"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Afyonkarahisar",
+                            Slug = "afyonkarahisar"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Ağrı",
+                            Slug = "agri"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Amasya",
+                            Slug = "amasya"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Ankara",
+                            Slug = "ankara"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Name = "Antalya",
+                            Slug = "antalya"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Name = "Artvin",
+                            Slug = "artvin"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Name = "Aydın",
+                            Slug = "aydin"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Name = "Balıkesir",
+                            Slug = "balikesir"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Name = "Bilecik",
+                            Slug = "bilecik"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Name = "Bingöl",
+                            Slug = "bingol"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Name = "Bitlis",
+                            Slug = "bitlis"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Name = "Bolu",
+                            Slug = "bolu"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Name = "Burdur",
+                            Slug = "burdur"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Name = "Bursa",
+                            Slug = "bursa"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Name = "Çanakkale",
+                            Slug = "canakkale"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Name = "Çankırı",
+                            Slug = "cankiri"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Name = "Çorum",
+                            Slug = "corum"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Name = "Denizli",
+                            Slug = "denizli"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            Name = "Diyarbakır",
+                            Slug = "diyarbakir"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            Name = "Edirne",
+                            Slug = "edirne"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            Name = "Elazığ",
+                            Slug = "elazig"
+                        },
+                        new
+                        {
+                            Id = 24,
+                            Name = "Erzincan",
+                            Slug = "erzincan"
+                        },
+                        new
+                        {
+                            Id = 25,
+                            Name = "Erzurum",
+                            Slug = "erzurum"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            Name = "Eskişehir",
+                            Slug = "eskisehir"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            Name = "Gaziantep",
+                            Slug = "gaziantep"
+                        },
+                        new
+                        {
+                            Id = 28,
+                            Name = "Giresun",
+                            Slug = "giresun"
+                        },
+                        new
+                        {
+                            Id = 29,
+                            Name = "Gümüşhane",
+                            Slug = "gumushane"
+                        },
+                        new
+                        {
+                            Id = 30,
+                            Name = "Hakkari",
+                            Slug = "hakkari"
+                        },
+                        new
+                        {
+                            Id = 31,
+                            Name = "Hatay",
+                            Slug = "hatay"
+                        },
+                        new
+                        {
+                            Id = 32,
+                            Name = "Isparta",
+                            Slug = "isparta"
+                        },
+                        new
+                        {
+                            Id = 33,
+                            Name = "Mersin",
+                            Slug = "mersin"
+                        },
+                        new
+                        {
+                            Id = 34,
+                            Name = "İstanbul",
+                            Slug = "istanbul"
+                        },
+                        new
+                        {
+                            Id = 35,
+                            Name = "İzmir",
+                            Slug = "izmir"
+                        },
+                        new
+                        {
+                            Id = 36,
+                            Name = "Kars",
+                            Slug = "kars"
+                        },
+                        new
+                        {
+                            Id = 37,
+                            Name = "Kastamonu",
+                            Slug = "kastamonu"
+                        },
+                        new
+                        {
+                            Id = 38,
+                            Name = "Kayseri",
+                            Slug = "kayseri"
+                        },
+                        new
+                        {
+                            Id = 39,
+                            Name = "Kırklareli",
+                            Slug = "kirklareli"
+                        },
+                        new
+                        {
+                            Id = 40,
+                            Name = "Kırşehir",
+                            Slug = "kirsehir"
+                        },
+                        new
+                        {
+                            Id = 41,
+                            Name = "Kocaeli",
+                            Slug = "kocaeli"
+                        },
+                        new
+                        {
+                            Id = 42,
+                            Name = "Konya",
+                            Slug = "konya"
+                        },
+                        new
+                        {
+                            Id = 43,
+                            Name = "Kütahya",
+                            Slug = "kutahya"
+                        },
+                        new
+                        {
+                            Id = 44,
+                            Name = "Malatya",
+                            Slug = "malatya"
+                        },
+                        new
+                        {
+                            Id = 45,
+                            Name = "Manisa",
+                            Slug = "manisa"
+                        },
+                        new
+                        {
+                            Id = 46,
+                            Name = "Kahramanmaraş",
+                            Slug = "kahramanmaras"
+                        },
+                        new
+                        {
+                            Id = 47,
+                            Name = "Mardin",
+                            Slug = "mardin"
+                        },
+                        new
+                        {
+                            Id = 48,
+                            Name = "Muğla",
+                            Slug = "mugla"
+                        },
+                        new
+                        {
+                            Id = 49,
+                            Name = "Muş",
+                            Slug = "mus"
+                        },
+                        new
+                        {
+                            Id = 50,
+                            Name = "Nevşehir",
+                            Slug = "nevsehir"
+                        },
+                        new
+                        {
+                            Id = 51,
+                            Name = "Niğde",
+                            Slug = "nigde"
+                        },
+                        new
+                        {
+                            Id = 52,
+                            Name = "Ordu",
+                            Slug = "ordu"
+                        },
+                        new
+                        {
+                            Id = 53,
+                            Name = "Rize",
+                            Slug = "rize"
+                        },
+                        new
+                        {
+                            Id = 54,
+                            Name = "Sakarya",
+                            Slug = "sakarya"
+                        },
+                        new
+                        {
+                            Id = 55,
+                            Name = "Samsun",
+                            Slug = "samsun"
+                        },
+                        new
+                        {
+                            Id = 56,
+                            Name = "Siirt",
+                            Slug = "siirt"
+                        },
+                        new
+                        {
+                            Id = 57,
+                            Name = "Sinop",
+                            Slug = "sinop"
+                        },
+                        new
+                        {
+                            Id = 58,
+                            Name = "Sivas",
+                            Slug = "sivas"
+                        },
+                        new
+                        {
+                            Id = 59,
+                            Name = "Tekirdağ",
+                            Slug = "tekirdag"
+                        },
+                        new
+                        {
+                            Id = 60,
+                            Name = "Tokat",
+                            Slug = "tokat"
+                        },
+                        new
+                        {
+                            Id = 61,
+                            Name = "Trabzon",
+                            Slug = "trabzon"
+                        },
+                        new
+                        {
+                            Id = 62,
+                            Name = "Tunceli",
+                            Slug = "tunceli"
+                        },
+                        new
+                        {
+                            Id = 63,
+                            Name = "Şanlıurfa",
+                            Slug = "sanliurfa"
+                        },
+                        new
+                        {
+                            Id = 64,
+                            Name = "Uşak",
+                            Slug = "usak"
+                        },
+                        new
+                        {
+                            Id = 65,
+                            Name = "Van",
+                            Slug = "van"
+                        },
+                        new
+                        {
+                            Id = 66,
+                            Name = "Yozgat",
+                            Slug = "yozgat"
+                        },
+                        new
+                        {
+                            Id = 67,
+                            Name = "Zonguldak",
+                            Slug = "zonguldak"
+                        },
+                        new
+                        {
+                            Id = 68,
+                            Name = "Aksaray",
+                            Slug = "aksaray"
+                        },
+                        new
+                        {
+                            Id = 69,
+                            Name = "Bayburt",
+                            Slug = "bayburt"
+                        },
+                        new
+                        {
+                            Id = 70,
+                            Name = "Karaman",
+                            Slug = "karaman"
+                        },
+                        new
+                        {
+                            Id = 71,
+                            Name = "Kırıkkale",
+                            Slug = "kirikkale"
+                        },
+                        new
+                        {
+                            Id = 72,
+                            Name = "Batman",
+                            Slug = "batman"
+                        },
+                        new
+                        {
+                            Id = 73,
+                            Name = "Şırnak",
+                            Slug = "sirnak"
+                        },
+                        new
+                        {
+                            Id = 74,
+                            Name = "Bartın",
+                            Slug = "bartin"
+                        },
+                        new
+                        {
+                            Id = 75,
+                            Name = "Ardahan",
+                            Slug = "ardahan"
+                        },
+                        new
+                        {
+                            Id = 76,
+                            Name = "Iğdır",
+                            Slug = "igdir"
+                        },
+                        new
+                        {
+                            Id = 77,
+                            Name = "Yalova",
+                            Slug = "yalova"
+                        },
+                        new
+                        {
+                            Id = 78,
+                            Name = "Karabük",
+                            Slug = "karabuk"
+                        },
+                        new
+                        {
+                            Id = 79,
+                            Name = "Kilis",
+                            Slug = "kilis"
+                        },
+                        new
+                        {
+                            Id = 80,
+                            Name = "Osmaniye",
+                            Slug = "osmaniye"
+                        },
+                        new
+                        {
+                            Id = 81,
+                            Name = "Düzce",
+                            Slug = "duzce"
+                        });
                 });
 
             modelBuilder.Entity("YGKobim.Domain.Locations.District", b =>
@@ -574,6 +1062,6819 @@ namespace YGKobim.Infrastructure.Persistence.Migrations
                         .HasDatabaseName("ix_districts_city_id_slug");
 
                     b.ToTable("districts", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1757,
+                            CityId = 1,
+                            Name = "Aladağ",
+                            Slug = "aladag"
+                        },
+                        new
+                        {
+                            Id = 1219,
+                            CityId = 1,
+                            Name = "Ceyhan",
+                            Slug = "ceyhan"
+                        },
+                        new
+                        {
+                            Id = 2033,
+                            CityId = 1,
+                            Name = "Çukurova",
+                            Slug = "cukurova"
+                        },
+                        new
+                        {
+                            Id = 1329,
+                            CityId = 1,
+                            Name = "Feke",
+                            Slug = "feke"
+                        },
+                        new
+                        {
+                            Id = 1806,
+                            CityId = 1,
+                            Name = "İmamoğlu",
+                            Slug = "imamoglu"
+                        },
+                        new
+                        {
+                            Id = 1437,
+                            CityId = 1,
+                            Name = "Karaisalı",
+                            Slug = "karaisali"
+                        },
+                        new
+                        {
+                            Id = 1443,
+                            CityId = 1,
+                            Name = "Karataş",
+                            Slug = "karatas"
+                        },
+                        new
+                        {
+                            Id = 1486,
+                            CityId = 1,
+                            Name = "Kozan",
+                            Slug = "kozan"
+                        },
+                        new
+                        {
+                            Id = 1580,
+                            CityId = 1,
+                            Name = "Pozantı",
+                            Slug = "pozanti"
+                        },
+                        new
+                        {
+                            Id = 1588,
+                            CityId = 1,
+                            Name = "Saimbeyli",
+                            Slug = "saimbeyli"
+                        },
+                        new
+                        {
+                            Id = 2032,
+                            CityId = 1,
+                            Name = "Sarıçam",
+                            Slug = "saricam"
+                        },
+                        new
+                        {
+                            Id = 1104,
+                            CityId = 1,
+                            Name = "Seyhan",
+                            Slug = "seyhan"
+                        },
+                        new
+                        {
+                            Id = 1687,
+                            CityId = 1,
+                            Name = "Tufanbeyli",
+                            Slug = "tufanbeyli"
+                        },
+                        new
+                        {
+                            Id = 1734,
+                            CityId = 1,
+                            Name = "Yumurtalık",
+                            Slug = "yumurtalik"
+                        },
+                        new
+                        {
+                            Id = 1748,
+                            CityId = 1,
+                            Name = "Yüreğir",
+                            Slug = "yuregir"
+                        },
+                        new
+                        {
+                            Id = 1182,
+                            CityId = 2,
+                            Name = "Besni",
+                            Slug = "besni"
+                        },
+                        new
+                        {
+                            Id = 1246,
+                            CityId = 2,
+                            Name = "Çelikhan",
+                            Slug = "celikhan"
+                        },
+                        new
+                        {
+                            Id = 1347,
+                            CityId = 2,
+                            Name = "Gerger",
+                            Slug = "gerger"
+                        },
+                        new
+                        {
+                            Id = 1354,
+                            CityId = 2,
+                            Name = "Gölbaşı",
+                            Slug = "golbasi"
+                        },
+                        new
+                        {
+                            Id = 1425,
+                            CityId = 2,
+                            Name = "Kahta",
+                            Slug = "kahta"
+                        },
+                        new
+                        {
+                            Id = 1105,
+                            CityId = 2,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1592,
+                            CityId = 2,
+                            Name = "Samsat",
+                            Slug = "samsat"
+                        },
+                        new
+                        {
+                            Id = 1985,
+                            CityId = 2,
+                            Name = "Sincik",
+                            Slug = "sincik"
+                        },
+                        new
+                        {
+                            Id = 1989,
+                            CityId = 2,
+                            Name = "Tut",
+                            Slug = "tut"
+                        },
+                        new
+                        {
+                            Id = 1771,
+                            CityId = 3,
+                            Name = "Başmakçı",
+                            Slug = "basmakci"
+                        },
+                        new
+                        {
+                            Id = 1773,
+                            CityId = 3,
+                            Name = "Bayat",
+                            Slug = "bayat"
+                        },
+                        new
+                        {
+                            Id = 1200,
+                            CityId = 3,
+                            Name = "Bolvadin",
+                            Slug = "bolvadin"
+                        },
+                        new
+                        {
+                            Id = 1239,
+                            CityId = 3,
+                            Name = "Çay",
+                            Slug = "cay"
+                        },
+                        new
+                        {
+                            Id = 1906,
+                            CityId = 3,
+                            Name = "Çobanlar",
+                            Slug = "cobanlar"
+                        },
+                        new
+                        {
+                            Id = 1267,
+                            CityId = 3,
+                            Name = "Dazkırı",
+                            Slug = "dazkiri"
+                        },
+                        new
+                        {
+                            Id = 1281,
+                            CityId = 3,
+                            Name = "Dinar",
+                            Slug = "dinar"
+                        },
+                        new
+                        {
+                            Id = 1306,
+                            CityId = 3,
+                            Name = "Emirdağ",
+                            Slug = "emirdag"
+                        },
+                        new
+                        {
+                            Id = 1923,
+                            CityId = 3,
+                            Name = "Evciler",
+                            Slug = "evciler"
+                        },
+                        new
+                        {
+                            Id = 1944,
+                            CityId = 3,
+                            Name = "Hocalar",
+                            Slug = "hocalar"
+                        },
+                        new
+                        {
+                            Id = 1404,
+                            CityId = 3,
+                            Name = "İhsaniye",
+                            Slug = "ihsaniye"
+                        },
+                        new
+                        {
+                            Id = 1809,
+                            CityId = 3,
+                            Name = "İscehisar",
+                            Slug = "iscehisar"
+                        },
+                        new
+                        {
+                            Id = 1961,
+                            CityId = 3,
+                            Name = "Kızılören",
+                            Slug = "kiziloren"
+                        },
+                        new
+                        {
+                            Id = 1108,
+                            CityId = 3,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1594,
+                            CityId = 3,
+                            Name = "Sandıklı",
+                            Slug = "sandikli"
+                        },
+                        new
+                        {
+                            Id = 1626,
+                            CityId = 3,
+                            Name = "Sinanpaşa",
+                            Slug = "sinanpasa"
+                        },
+                        new
+                        {
+                            Id = 1664,
+                            CityId = 3,
+                            Name = "Şuhut",
+                            Slug = "suhut"
+                        },
+                        new
+                        {
+                            Id = 1639,
+                            CityId = 3,
+                            Name = "Sultandağı",
+                            Slug = "sultandagi"
+                        },
+                        new
+                        {
+                            Id = 1283,
+                            CityId = 4,
+                            Name = "Diyadin",
+                            Slug = "diyadin"
+                        },
+                        new
+                        {
+                            Id = 1287,
+                            CityId = 4,
+                            Name = "Doğubayazıt",
+                            Slug = "dogubayazit"
+                        },
+                        new
+                        {
+                            Id = 1301,
+                            CityId = 4,
+                            Name = "Eleşkirt",
+                            Slug = "eleskirt"
+                        },
+                        new
+                        {
+                            Id = 1379,
+                            CityId = 4,
+                            Name = "Hamur",
+                            Slug = "hamur"
+                        },
+                        new
+                        {
+                            Id = 1111,
+                            CityId = 4,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1568,
+                            CityId = 4,
+                            Name = "Patnos",
+                            Slug = "patnos"
+                        },
+                        new
+                        {
+                            Id = 1667,
+                            CityId = 4,
+                            Name = "Taşlıçay",
+                            Slug = "taslicay"
+                        },
+                        new
+                        {
+                            Id = 1691,
+                            CityId = 4,
+                            Name = "Tutak",
+                            Slug = "tutak"
+                        },
+                        new
+                        {
+                            Id = 1363,
+                            CityId = 5,
+                            Name = "Göynücek",
+                            Slug = "goynucek"
+                        },
+                        new
+                        {
+                            Id = 1368,
+                            CityId = 5,
+                            Name = "Gümüşhacıköy",
+                            Slug = "gumushacikoy"
+                        },
+                        new
+                        {
+                            Id = 1938,
+                            CityId = 5,
+                            Name = "Hamamözü",
+                            Slug = "hamamozu"
+                        },
+                        new
+                        {
+                            Id = 1134,
+                            CityId = 5,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1524,
+                            CityId = 5,
+                            Name = "Merzifon",
+                            Slug = "merzifon"
+                        },
+                        new
+                        {
+                            Id = 1641,
+                            CityId = 5,
+                            Name = "Suluova",
+                            Slug = "suluova"
+                        },
+                        new
+                        {
+                            Id = 1668,
+                            CityId = 5,
+                            Name = "Taşova",
+                            Slug = "tasova"
+                        },
+                        new
+                        {
+                            Id = 1872,
+                            CityId = 6,
+                            Name = "Akyurt",
+                            Slug = "akyurt"
+                        },
+                        new
+                        {
+                            Id = 1130,
+                            CityId = 6,
+                            Name = "Altındağ",
+                            Slug = "altindag"
+                        },
+                        new
+                        {
+                            Id = 1157,
+                            CityId = 6,
+                            Name = "Ayaş",
+                            Slug = "ayas"
+                        },
+                        new
+                        {
+                            Id = 1167,
+                            CityId = 6,
+                            Name = "Bala",
+                            Slug = "bala"
+                        },
+                        new
+                        {
+                            Id = 1187,
+                            CityId = 6,
+                            Name = "Beypazarı",
+                            Slug = "beypazari"
+                        },
+                        new
+                        {
+                            Id = 1227,
+                            CityId = 6,
+                            Name = "Çamlıdere",
+                            Slug = "camlidere"
+                        },
+                        new
+                        {
+                            Id = 1231,
+                            CityId = 6,
+                            Name = "Çankaya",
+                            Slug = "cankaya"
+                        },
+                        new
+                        {
+                            Id = 1260,
+                            CityId = 6,
+                            Name = "Çubuk",
+                            Slug = "cubuk"
+                        },
+                        new
+                        {
+                            Id = 1302,
+                            CityId = 6,
+                            Name = "Elmadağ",
+                            Slug = "elmadag"
+                        },
+                        new
+                        {
+                            Id = 1922,
+                            CityId = 6,
+                            Name = "Etimesgut",
+                            Slug = "etimesgut"
+                        },
+                        new
+                        {
+                            Id = 1924,
+                            CityId = 6,
+                            Name = "Evren",
+                            Slug = "evren"
+                        },
+                        new
+                        {
+                            Id = 1744,
+                            CityId = 6,
+                            Name = "Gölbaşı",
+                            Slug = "golbasi"
+                        },
+                        new
+                        {
+                            Id = 1365,
+                            CityId = 6,
+                            Name = "Güdül",
+                            Slug = "gudul"
+                        },
+                        new
+                        {
+                            Id = 1387,
+                            CityId = 6,
+                            Name = "Haymana",
+                            Slug = "haymana"
+                        },
+                        new
+                        {
+                            Id = 1815,
+                            CityId = 6,
+                            Name = "Kahramankazan",
+                            Slug = "kahramankazan"
+                        },
+                        new
+                        {
+                            Id = 1427,
+                            CityId = 6,
+                            Name = "Kalecik",
+                            Slug = "kalecik"
+                        },
+                        new
+                        {
+                            Id = 1745,
+                            CityId = 6,
+                            Name = "Keçiören",
+                            Slug = "kecioren"
+                        },
+                        new
+                        {
+                            Id = 1473,
+                            CityId = 6,
+                            Name = "Kızılcahamam",
+                            Slug = "kizilcahamam"
+                        },
+                        new
+                        {
+                            Id = 1746,
+                            CityId = 6,
+                            Name = "Mamak",
+                            Slug = "mamak"
+                        },
+                        new
+                        {
+                            Id = 1539,
+                            CityId = 6,
+                            Name = "Nallıhan",
+                            Slug = "nallihan"
+                        },
+                        new
+                        {
+                            Id = 1578,
+                            CityId = 6,
+                            Name = "Polatlı",
+                            Slug = "polatli"
+                        },
+                        new
+                        {
+                            Id = 2034,
+                            CityId = 6,
+                            Name = "Pursaklar",
+                            Slug = "pursaklar"
+                        },
+                        new
+                        {
+                            Id = 1658,
+                            CityId = 6,
+                            Name = "Şereflikoçhisar",
+                            Slug = "sereflikochisar"
+                        },
+                        new
+                        {
+                            Id = 1747,
+                            CityId = 6,
+                            Name = "Sincan",
+                            Slug = "sincan"
+                        },
+                        new
+                        {
+                            Id = 1723,
+                            CityId = 6,
+                            Name = "Yenimahalle",
+                            Slug = "yenimahalle"
+                        },
+                        new
+                        {
+                            Id = 1121,
+                            CityId = 7,
+                            Name = "Akseki",
+                            Slug = "akseki"
+                        },
+                        new
+                        {
+                            Id = 2035,
+                            CityId = 7,
+                            Name = "Aksu",
+                            Slug = "aksu"
+                        },
+                        new
+                        {
+                            Id = 1126,
+                            CityId = 7,
+                            Name = "Alanya",
+                            Slug = "alanya"
+                        },
+                        new
+                        {
+                            Id = 1811,
+                            CityId = 7,
+                            Name = "Demre",
+                            Slug = "demre"
+                        },
+                        new
+                        {
+                            Id = 2036,
+                            CityId = 7,
+                            Name = "Döşemealtı",
+                            Slug = "dosemealti"
+                        },
+                        new
+                        {
+                            Id = 1303,
+                            CityId = 7,
+                            Name = "Elmalı",
+                            Slug = "elmali"
+                        },
+                        new
+                        {
+                            Id = 1333,
+                            CityId = 7,
+                            Name = "Finike",
+                            Slug = "finike"
+                        },
+                        new
+                        {
+                            Id = 1337,
+                            CityId = 7,
+                            Name = "Gazipaşa",
+                            Slug = "gazipasa"
+                        },
+                        new
+                        {
+                            Id = 1370,
+                            CityId = 7,
+                            Name = "Gündoğmuş",
+                            Slug = "gundogmus"
+                        },
+                        new
+                        {
+                            Id = 1946,
+                            CityId = 7,
+                            Name = "İbradı",
+                            Slug = "ibradi"
+                        },
+                        new
+                        {
+                            Id = 1451,
+                            CityId = 7,
+                            Name = "Kaş",
+                            Slug = "kas"
+                        },
+                        new
+                        {
+                            Id = 1959,
+                            CityId = 7,
+                            Name = "Kemer",
+                            Slug = "kemer"
+                        },
+                        new
+                        {
+                            Id = 2037,
+                            CityId = 7,
+                            Name = "Kepez",
+                            Slug = "kepez"
+                        },
+                        new
+                        {
+                            Id = 2038,
+                            CityId = 7,
+                            Name = "Konyaaltı",
+                            Slug = "konyaalti"
+                        },
+                        new
+                        {
+                            Id = 1483,
+                            CityId = 7,
+                            Name = "Korkuteli",
+                            Slug = "korkuteli"
+                        },
+                        new
+                        {
+                            Id = 1492,
+                            CityId = 7,
+                            Name = "Kumluca",
+                            Slug = "kumluca"
+                        },
+                        new
+                        {
+                            Id = 1512,
+                            CityId = 7,
+                            Name = "Manavgat",
+                            Slug = "manavgat"
+                        },
+                        new
+                        {
+                            Id = 2039,
+                            CityId = 7,
+                            Name = "Muratpaşa",
+                            Slug = "muratpasa"
+                        },
+                        new
+                        {
+                            Id = 1616,
+                            CityId = 7,
+                            Name = "Serik",
+                            Slug = "serik"
+                        },
+                        new
+                        {
+                            Id = 1145,
+                            CityId = 8,
+                            Name = "Ardanuç",
+                            Slug = "ardanuc"
+                        },
+                        new
+                        {
+                            Id = 1147,
+                            CityId = 8,
+                            Name = "Arhavi",
+                            Slug = "arhavi"
+                        },
+                        new
+                        {
+                            Id = 1202,
+                            CityId = 8,
+                            Name = "Borçka",
+                            Slug = "borcka"
+                        },
+                        new
+                        {
+                            Id = 1395,
+                            CityId = 8,
+                            Name = "Hopa",
+                            Slug = "hopa"
+                        },
+                        new
+                        {
+                            Id = 2105,
+                            CityId = 8,
+                            Name = "Kemalpaşa",
+                            Slug = "kemalpasa"
+                        },
+                        new
+                        {
+                            Id = 1152,
+                            CityId = 8,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1828,
+                            CityId = 8,
+                            Name = "Murgul",
+                            Slug = "murgul"
+                        },
+                        new
+                        {
+                            Id = 1653,
+                            CityId = 8,
+                            Name = "Şavşat",
+                            Slug = "savsat"
+                        },
+                        new
+                        {
+                            Id = 1736,
+                            CityId = 8,
+                            Name = "Yusufeli",
+                            Slug = "yusufeli"
+                        },
+                        new
+                        {
+                            Id = 1206,
+                            CityId = 9,
+                            Name = "Bozdoğan",
+                            Slug = "bozdogan"
+                        },
+                        new
+                        {
+                            Id = 1781,
+                            CityId = 9,
+                            Name = "Buharkent",
+                            Slug = "buharkent"
+                        },
+                        new
+                        {
+                            Id = 1256,
+                            CityId = 9,
+                            Name = "Çine",
+                            Slug = "cine"
+                        },
+                        new
+                        {
+                            Id = 2000,
+                            CityId = 9,
+                            Name = "Didim",
+                            Slug = "didim"
+                        },
+                        new
+                        {
+                            Id = 2076,
+                            CityId = 9,
+                            Name = "Efeler",
+                            Slug = "efeler"
+                        },
+                        new
+                        {
+                            Id = 1348,
+                            CityId = 9,
+                            Name = "Germencik",
+                            Slug = "germencik"
+                        },
+                        new
+                        {
+                            Id = 1807,
+                            CityId = 9,
+                            Name = "İncirliova",
+                            Slug = "incirliova"
+                        },
+                        new
+                        {
+                            Id = 1435,
+                            CityId = 9,
+                            Name = "Karacasu",
+                            Slug = "karacasu"
+                        },
+                        new
+                        {
+                            Id = 1957,
+                            CityId = 9,
+                            Name = "Karpuzlu",
+                            Slug = "karpuzlu"
+                        },
+                        new
+                        {
+                            Id = 1479,
+                            CityId = 9,
+                            Name = "Koçarlı",
+                            Slug = "kocarli"
+                        },
+                        new
+                        {
+                            Id = 1968,
+                            CityId = 9,
+                            Name = "Köşk",
+                            Slug = "kosk"
+                        },
+                        new
+                        {
+                            Id = 1497,
+                            CityId = 9,
+                            Name = "Kuşadası",
+                            Slug = "kusadasi"
+                        },
+                        new
+                        {
+                            Id = 1498,
+                            CityId = 9,
+                            Name = "Kuyucak",
+                            Slug = "kuyucak"
+                        },
+                        new
+                        {
+                            Id = 1542,
+                            CityId = 9,
+                            Name = "Nazilli",
+                            Slug = "nazilli"
+                        },
+                        new
+                        {
+                            Id = 1637,
+                            CityId = 9,
+                            Name = "Söke",
+                            Slug = "soke"
+                        },
+                        new
+                        {
+                            Id = 1640,
+                            CityId = 9,
+                            Name = "Sultanhisar",
+                            Slug = "sultanhisar"
+                        },
+                        new
+                        {
+                            Id = 1724,
+                            CityId = 9,
+                            Name = "Yenipazar",
+                            Slug = "yenipazar"
+                        },
+                        new
+                        {
+                            Id = 2077,
+                            CityId = 10,
+                            Name = "Altıeylül",
+                            Slug = "altieylul"
+                        },
+                        new
+                        {
+                            Id = 1161,
+                            CityId = 10,
+                            Name = "Ayvalık",
+                            Slug = "ayvalik"
+                        },
+                        new
+                        {
+                            Id = 1169,
+                            CityId = 10,
+                            Name = "Balya",
+                            Slug = "balya"
+                        },
+                        new
+                        {
+                            Id = 1171,
+                            CityId = 10,
+                            Name = "Bandırma",
+                            Slug = "bandirma"
+                        },
+                        new
+                        {
+                            Id = 1191,
+                            CityId = 10,
+                            Name = "Bigadiç",
+                            Slug = "bigadic"
+                        },
+                        new
+                        {
+                            Id = 1216,
+                            CityId = 10,
+                            Name = "Burhaniye",
+                            Slug = "burhaniye"
+                        },
+                        new
+                        {
+                            Id = 1291,
+                            CityId = 10,
+                            Name = "Dursunbey",
+                            Slug = "dursunbey"
+                        },
+                        new
+                        {
+                            Id = 1294,
+                            CityId = 10,
+                            Name = "Edremit",
+                            Slug = "edremit"
+                        },
+                        new
+                        {
+                            Id = 1310,
+                            CityId = 10,
+                            Name = "Erdek",
+                            Slug = "erdek"
+                        },
+                        new
+                        {
+                            Id = 1928,
+                            CityId = 10,
+                            Name = "Gömeç",
+                            Slug = "gomec"
+                        },
+                        new
+                        {
+                            Id = 1360,
+                            CityId = 10,
+                            Name = "Gönen",
+                            Slug = "gonen"
+                        },
+                        new
+                        {
+                            Id = 1384,
+                            CityId = 10,
+                            Name = "Havran",
+                            Slug = "havran"
+                        },
+                        new
+                        {
+                            Id = 1418,
+                            CityId = 10,
+                            Name = "İvrindi",
+                            Slug = "ivrindi"
+                        },
+                        new
+                        {
+                            Id = 2078,
+                            CityId = 10,
+                            Name = "Karesi",
+                            Slug = "karesi"
+                        },
+                        new
+                        {
+                            Id = 1462,
+                            CityId = 10,
+                            Name = "Kepsut",
+                            Slug = "kepsut"
+                        },
+                        new
+                        {
+                            Id = 1514,
+                            CityId = 10,
+                            Name = "Manyas",
+                            Slug = "manyas"
+                        },
+                        new
+                        {
+                            Id = 1824,
+                            CityId = 10,
+                            Name = "Marmara",
+                            Slug = "marmara"
+                        },
+                        new
+                        {
+                            Id = 1608,
+                            CityId = 10,
+                            Name = "Savaştepe",
+                            Slug = "savastepe"
+                        },
+                        new
+                        {
+                            Id = 1619,
+                            CityId = 10,
+                            Name = "Sındırgı",
+                            Slug = "sindirgi"
+                        },
+                        new
+                        {
+                            Id = 1644,
+                            CityId = 10,
+                            Name = "Susurluk",
+                            Slug = "susurluk"
+                        },
+                        new
+                        {
+                            Id = 1210,
+                            CityId = 11,
+                            Name = "Bozüyük",
+                            Slug = "bozuyuk"
+                        },
+                        new
+                        {
+                            Id = 1359,
+                            CityId = 11,
+                            Name = "Gölpazarı",
+                            Slug = "golpazari"
+                        },
+                        new
+                        {
+                            Id = 1948,
+                            CityId = 11,
+                            Name = "İnhisar",
+                            Slug = "inhisar"
+                        },
+                        new
+                        {
+                            Id = 1192,
+                            CityId = 11,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1559,
+                            CityId = 11,
+                            Name = "Osmaneli",
+                            Slug = "osmaneli"
+                        },
+                        new
+                        {
+                            Id = 1571,
+                            CityId = 11,
+                            Name = "Pazaryeri",
+                            Slug = "pazaryeri"
+                        },
+                        new
+                        {
+                            Id = 1636,
+                            CityId = 11,
+                            Name = "Söğüt",
+                            Slug = "sogut"
+                        },
+                        new
+                        {
+                            Id = 1857,
+                            CityId = 11,
+                            Name = "Yenipazar",
+                            Slug = "yenipazar"
+                        },
+                        new
+                        {
+                            Id = 1750,
+                            CityId = 12,
+                            Name = "Adaklı",
+                            Slug = "adakli"
+                        },
+                        new
+                        {
+                            Id = 1344,
+                            CityId = 12,
+                            Name = "Genç",
+                            Slug = "genc"
+                        },
+                        new
+                        {
+                            Id = 1446,
+                            CityId = 12,
+                            Name = "Karlıova",
+                            Slug = "karliova"
+                        },
+                        new
+                        {
+                            Id = 1475,
+                            CityId = 12,
+                            Name = "Kiğı",
+                            Slug = "kigi"
+                        },
+                        new
+                        {
+                            Id = 1193,
+                            CityId = 12,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1633,
+                            CityId = 12,
+                            Name = "Solhan",
+                            Slug = "solhan"
+                        },
+                        new
+                        {
+                            Id = 1855,
+                            CityId = 12,
+                            Name = "Yayladere",
+                            Slug = "yayladere"
+                        },
+                        new
+                        {
+                            Id = 1996,
+                            CityId = 12,
+                            Name = "Yedisu",
+                            Slug = "yedisu"
+                        },
+                        new
+                        {
+                            Id = 1106,
+                            CityId = 13,
+                            Name = "Adilcevaz",
+                            Slug = "adilcevaz"
+                        },
+                        new
+                        {
+                            Id = 1112,
+                            CityId = 13,
+                            Name = "Ahlat",
+                            Slug = "ahlat"
+                        },
+                        new
+                        {
+                            Id = 1798,
+                            CityId = 13,
+                            Name = "Güroymak",
+                            Slug = "guroymak"
+                        },
+                        new
+                        {
+                            Id = 1394,
+                            CityId = 13,
+                            Name = "Hizan",
+                            Slug = "hizan"
+                        },
+                        new
+                        {
+                            Id = 1196,
+                            CityId = 13,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1537,
+                            CityId = 13,
+                            Name = "Mutki",
+                            Slug = "mutki"
+                        },
+                        new
+                        {
+                            Id = 1669,
+                            CityId = 13,
+                            Name = "Tatvan",
+                            Slug = "tatvan"
+                        },
+                        new
+                        {
+                            Id = 1916,
+                            CityId = 14,
+                            Name = "Dörtdivan",
+                            Slug = "dortdivan"
+                        },
+                        new
+                        {
+                            Id = 1346,
+                            CityId = 14,
+                            Name = "Gerede",
+                            Slug = "gerede"
+                        },
+                        new
+                        {
+                            Id = 1364,
+                            CityId = 14,
+                            Name = "Göynük",
+                            Slug = "goynuk"
+                        },
+                        new
+                        {
+                            Id = 1466,
+                            CityId = 14,
+                            Name = "Kıbrıscık",
+                            Slug = "kibriscik"
+                        },
+                        new
+                        {
+                            Id = 1522,
+                            CityId = 14,
+                            Name = "Mengen",
+                            Slug = "mengen"
+                        },
+                        new
+                        {
+                            Id = 1199,
+                            CityId = 14,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1531,
+                            CityId = 14,
+                            Name = "Mudurnu",
+                            Slug = "mudurnu"
+                        },
+                        new
+                        {
+                            Id = 1610,
+                            CityId = 14,
+                            Name = "Seben",
+                            Slug = "seben"
+                        },
+                        new
+                        {
+                            Id = 1997,
+                            CityId = 14,
+                            Name = "Yeniçağa",
+                            Slug = "yenicaga"
+                        },
+                        new
+                        {
+                            Id = 1109,
+                            CityId = 15,
+                            Name = "Ağlasun",
+                            Slug = "aglasun"
+                        },
+                        new
+                        {
+                            Id = 1874,
+                            CityId = 15,
+                            Name = "Altınyayla",
+                            Slug = "altinyayla"
+                        },
+                        new
+                        {
+                            Id = 1211,
+                            CityId = 15,
+                            Name = "Bucak",
+                            Slug = "bucak"
+                        },
+                        new
+                        {
+                            Id = 1899,
+                            CityId = 15,
+                            Name = "Çavdır",
+                            Slug = "cavdir"
+                        },
+                        new
+                        {
+                            Id = 1903,
+                            CityId = 15,
+                            Name = "Çeltikçi",
+                            Slug = "celtikci"
+                        },
+                        new
+                        {
+                            Id = 1357,
+                            CityId = 15,
+                            Name = "Gölhisar",
+                            Slug = "golhisar"
+                        },
+                        new
+                        {
+                            Id = 1813,
+                            CityId = 15,
+                            Name = "Karamanlı",
+                            Slug = "karamanli"
+                        },
+                        new
+                        {
+                            Id = 1816,
+                            CityId = 15,
+                            Name = "Kemer",
+                            Slug = "kemer"
+                        },
+                        new
+                        {
+                            Id = 1215,
+                            CityId = 15,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1672,
+                            CityId = 15,
+                            Name = "Tefenni",
+                            Slug = "tefenni"
+                        },
+                        new
+                        {
+                            Id = 1728,
+                            CityId = 15,
+                            Name = "Yeşilova",
+                            Slug = "yesilova"
+                        },
+                        new
+                        {
+                            Id = 1783,
+                            CityId = 16,
+                            Name = "Büyükorhan",
+                            Slug = "buyukorhan"
+                        },
+                        new
+                        {
+                            Id = 1343,
+                            CityId = 16,
+                            Name = "Gemlik",
+                            Slug = "gemlik"
+                        },
+                        new
+                        {
+                            Id = 1935,
+                            CityId = 16,
+                            Name = "Gürsu",
+                            Slug = "gursu"
+                        },
+                        new
+                        {
+                            Id = 1799,
+                            CityId = 16,
+                            Name = "Harmancık",
+                            Slug = "harmancik"
+                        },
+                        new
+                        {
+                            Id = 1411,
+                            CityId = 16,
+                            Name = "İnegöl",
+                            Slug = "inegol"
+                        },
+                        new
+                        {
+                            Id = 1420,
+                            CityId = 16,
+                            Name = "İznik",
+                            Slug = "iznik"
+                        },
+                        new
+                        {
+                            Id = 1434,
+                            CityId = 16,
+                            Name = "Karacabey",
+                            Slug = "karacabey"
+                        },
+                        new
+                        {
+                            Id = 1457,
+                            CityId = 16,
+                            Name = "Keles",
+                            Slug = "keles"
+                        },
+                        new
+                        {
+                            Id = 1960,
+                            CityId = 16,
+                            Name = "Kestel",
+                            Slug = "kestel"
+                        },
+                        new
+                        {
+                            Id = 1530,
+                            CityId = 16,
+                            Name = "Mudanya",
+                            Slug = "mudanya"
+                        },
+                        new
+                        {
+                            Id = 1535,
+                            CityId = 16,
+                            Name = "Mustafakemalpaşa",
+                            Slug = "mustafakemalpasa"
+                        },
+                        new
+                        {
+                            Id = 1829,
+                            CityId = 16,
+                            Name = "Nilüfer",
+                            Slug = "nilufer"
+                        },
+                        new
+                        {
+                            Id = 1553,
+                            CityId = 16,
+                            Name = "Orhaneli",
+                            Slug = "orhaneli"
+                        },
+                        new
+                        {
+                            Id = 1554,
+                            CityId = 16,
+                            Name = "Orhangazi",
+                            Slug = "orhangazi"
+                        },
+                        new
+                        {
+                            Id = 1832,
+                            CityId = 16,
+                            Name = "Osmangazi",
+                            Slug = "osmangazi"
+                        },
+                        new
+                        {
+                            Id = 1725,
+                            CityId = 16,
+                            Name = "Yenişehir",
+                            Slug = "yenisehir"
+                        },
+                        new
+                        {
+                            Id = 1859,
+                            CityId = 16,
+                            Name = "Yıldırım",
+                            Slug = "yildirim"
+                        },
+                        new
+                        {
+                            Id = 1160,
+                            CityId = 17,
+                            Name = "Ayvacık",
+                            Slug = "ayvacik"
+                        },
+                        new
+                        {
+                            Id = 1180,
+                            CityId = 17,
+                            Name = "Bayramiç",
+                            Slug = "bayramic"
+                        },
+                        new
+                        {
+                            Id = 1190,
+                            CityId = 17,
+                            Name = "Biga",
+                            Slug = "biga"
+                        },
+                        new
+                        {
+                            Id = 1205,
+                            CityId = 17,
+                            Name = "Bozcaada",
+                            Slug = "bozcaada"
+                        },
+                        new
+                        {
+                            Id = 1229,
+                            CityId = 17,
+                            Name = "Çan",
+                            Slug = "can"
+                        },
+                        new
+                        {
+                            Id = 1293,
+                            CityId = 17,
+                            Name = "Eceabat",
+                            Slug = "eceabat"
+                        },
+                        new
+                        {
+                            Id = 1326,
+                            CityId = 17,
+                            Name = "Ezine",
+                            Slug = "ezine"
+                        },
+                        new
+                        {
+                            Id = 1340,
+                            CityId = 17,
+                            Name = "Gelibolu",
+                            Slug = "gelibolu"
+                        },
+                        new
+                        {
+                            Id = 1408,
+                            CityId = 17,
+                            Name = "Gökçeada",
+                            Slug = "gokceada"
+                        },
+                        new
+                        {
+                            Id = 1503,
+                            CityId = 17,
+                            Name = "Lapseki",
+                            Slug = "lapseki"
+                        },
+                        new
+                        {
+                            Id = 1230,
+                            CityId = 17,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1722,
+                            CityId = 17,
+                            Name = "Yenice",
+                            Slug = "yenice"
+                        },
+                        new
+                        {
+                            Id = 1765,
+                            CityId = 18,
+                            Name = "Atkaracalar",
+                            Slug = "atkaracalar"
+                        },
+                        new
+                        {
+                            Id = 1885,
+                            CityId = 18,
+                            Name = "Bayramören",
+                            Slug = "bayramoren"
+                        },
+                        new
+                        {
+                            Id = 1248,
+                            CityId = 18,
+                            Name = "Çerkeş",
+                            Slug = "cerkes"
+                        },
+                        new
+                        {
+                            Id = 1300,
+                            CityId = 18,
+                            Name = "Eldivan",
+                            Slug = "eldivan"
+                        },
+                        new
+                        {
+                            Id = 1399,
+                            CityId = 18,
+                            Name = "Ilgaz",
+                            Slug = "ilgaz"
+                        },
+                        new
+                        {
+                            Id = 1817,
+                            CityId = 18,
+                            Name = "Kızılırmak",
+                            Slug = "kizilirmak"
+                        },
+                        new
+                        {
+                            Id = 1963,
+                            CityId = 18,
+                            Name = "Korgun",
+                            Slug = "korgun"
+                        },
+                        new
+                        {
+                            Id = 1494,
+                            CityId = 18,
+                            Name = "Kurşunlu",
+                            Slug = "kursunlu"
+                        },
+                        new
+                        {
+                            Id = 1232,
+                            CityId = 18,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1555,
+                            CityId = 18,
+                            Name = "Orta",
+                            Slug = "orta"
+                        },
+                        new
+                        {
+                            Id = 1649,
+                            CityId = 18,
+                            Name = "Şabanözü",
+                            Slug = "sabanozu"
+                        },
+                        new
+                        {
+                            Id = 1718,
+                            CityId = 18,
+                            Name = "Yapraklı",
+                            Slug = "yaprakli"
+                        },
+                        new
+                        {
+                            Id = 1124,
+                            CityId = 19,
+                            Name = "Alaca",
+                            Slug = "alaca"
+                        },
+                        new
+                        {
+                            Id = 1177,
+                            CityId = 19,
+                            Name = "Bayat",
+                            Slug = "bayat"
+                        },
+                        new
+                        {
+                            Id = 1778,
+                            CityId = 19,
+                            Name = "Boğazkale",
+                            Slug = "bogazkale"
+                        },
+                        new
+                        {
+                            Id = 1911,
+                            CityId = 19,
+                            Name = "Dodurga",
+                            Slug = "dodurga"
+                        },
+                        new
+                        {
+                            Id = 1414,
+                            CityId = 19,
+                            Name = "İskilip",
+                            Slug = "iskilip"
+                        },
+                        new
+                        {
+                            Id = 1445,
+                            CityId = 19,
+                            Name = "Kargı",
+                            Slug = "kargi"
+                        },
+                        new
+                        {
+                            Id = 1972,
+                            CityId = 19,
+                            Name = "Laçin",
+                            Slug = "lacin"
+                        },
+                        new
+                        {
+                            Id = 1520,
+                            CityId = 19,
+                            Name = "Mecitözü",
+                            Slug = "mecitozu"
+                        },
+                        new
+                        {
+                            Id = 1259,
+                            CityId = 19,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1976,
+                            CityId = 19,
+                            Name = "Oğuzlar",
+                            Slug = "oguzlar"
+                        },
+                        new
+                        {
+                            Id = 1556,
+                            CityId = 19,
+                            Name = "Ortaköy",
+                            Slug = "ortakoy"
+                        },
+                        new
+                        {
+                            Id = 1558,
+                            CityId = 19,
+                            Name = "Osmancık",
+                            Slug = "osmancik"
+                        },
+                        new
+                        {
+                            Id = 1642,
+                            CityId = 19,
+                            Name = "Sungurlu",
+                            Slug = "sungurlu"
+                        },
+                        new
+                        {
+                            Id = 1850,
+                            CityId = 19,
+                            Name = "Uğurludağ",
+                            Slug = "ugurludag"
+                        },
+                        new
+                        {
+                            Id = 1102,
+                            CityId = 20,
+                            Name = "Acıpayam",
+                            Slug = "acipayam"
+                        },
+                        new
+                        {
+                            Id = 1769,
+                            CityId = 20,
+                            Name = "Babadağ",
+                            Slug = "babadag"
+                        },
+                        new
+                        {
+                            Id = 1881,
+                            CityId = 20,
+                            Name = "Baklan",
+                            Slug = "baklan"
+                        },
+                        new
+                        {
+                            Id = 1774,
+                            CityId = 20,
+                            Name = "Bekilli",
+                            Slug = "bekilli"
+                        },
+                        new
+                        {
+                            Id = 1888,
+                            CityId = 20,
+                            Name = "Beyağaç",
+                            Slug = "beyagac"
+                        },
+                        new
+                        {
+                            Id = 1889,
+                            CityId = 20,
+                            Name = "Bozkurt",
+                            Slug = "bozkurt"
+                        },
+                        new
+                        {
+                            Id = 1214,
+                            CityId = 20,
+                            Name = "Buldan",
+                            Slug = "buldan"
+                        },
+                        new
+                        {
+                            Id = 1224,
+                            CityId = 20,
+                            Name = "Çal",
+                            Slug = "cal"
+                        },
+                        new
+                        {
+                            Id = 1226,
+                            CityId = 20,
+                            Name = "Çameli",
+                            Slug = "cameli"
+                        },
+                        new
+                        {
+                            Id = 1233,
+                            CityId = 20,
+                            Name = "Çardak",
+                            Slug = "cardak"
+                        },
+                        new
+                        {
+                            Id = 1257,
+                            CityId = 20,
+                            Name = "Çivril",
+                            Slug = "civril"
+                        },
+                        new
+                        {
+                            Id = 1371,
+                            CityId = 20,
+                            Name = "Güney",
+                            Slug = "guney"
+                        },
+                        new
+                        {
+                            Id = 1803,
+                            CityId = 20,
+                            Name = "Honaz",
+                            Slug = "honaz"
+                        },
+                        new
+                        {
+                            Id = 1426,
+                            CityId = 20,
+                            Name = "Kale",
+                            Slug = "kale"
+                        },
+                        new
+                        {
+                            Id = 2079,
+                            CityId = 20,
+                            Name = "Merkezefendi",
+                            Slug = "merkezefendi"
+                        },
+                        new
+                        {
+                            Id = 1871,
+                            CityId = 20,
+                            Name = "Pamukkale",
+                            Slug = "pamukkale"
+                        },
+                        new
+                        {
+                            Id = 1597,
+                            CityId = 20,
+                            Name = "Sarayköy",
+                            Slug = "saraykoy"
+                        },
+                        new
+                        {
+                            Id = 1840,
+                            CityId = 20,
+                            Name = "Serinhisar",
+                            Slug = "serinhisar"
+                        },
+                        new
+                        {
+                            Id = 1670,
+                            CityId = 20,
+                            Name = "Tavas",
+                            Slug = "tavas"
+                        },
+                        new
+                        {
+                            Id = 2040,
+                            CityId = 21,
+                            Name = "Bağlar",
+                            Slug = "baglar"
+                        },
+                        new
+                        {
+                            Id = 1195,
+                            CityId = 21,
+                            Name = "Bismil",
+                            Slug = "bismil"
+                        },
+                        new
+                        {
+                            Id = 1249,
+                            CityId = 21,
+                            Name = "Çermik",
+                            Slug = "cermik"
+                        },
+                        new
+                        {
+                            Id = 1253,
+                            CityId = 21,
+                            Name = "Çınar",
+                            Slug = "cinar"
+                        },
+                        new
+                        {
+                            Id = 1263,
+                            CityId = 21,
+                            Name = "Çüngüş",
+                            Slug = "cungus"
+                        },
+                        new
+                        {
+                            Id = 1278,
+                            CityId = 21,
+                            Name = "Dicle",
+                            Slug = "dicle"
+                        },
+                        new
+                        {
+                            Id = 1791,
+                            CityId = 21,
+                            Name = "Eğil",
+                            Slug = "egil"
+                        },
+                        new
+                        {
+                            Id = 1315,
+                            CityId = 21,
+                            Name = "Ergani",
+                            Slug = "ergani"
+                        },
+                        new
+                        {
+                            Id = 1381,
+                            CityId = 21,
+                            Name = "Hani",
+                            Slug = "hani"
+                        },
+                        new
+                        {
+                            Id = 1389,
+                            CityId = 21,
+                            Name = "Hazro",
+                            Slug = "hazro"
+                        },
+                        new
+                        {
+                            Id = 2041,
+                            CityId = 21,
+                            Name = "Kayapınar",
+                            Slug = "kayapinar"
+                        },
+                        new
+                        {
+                            Id = 1962,
+                            CityId = 21,
+                            Name = "Kocaköy",
+                            Slug = "kocakoy"
+                        },
+                        new
+                        {
+                            Id = 1490,
+                            CityId = 21,
+                            Name = "Kulp",
+                            Slug = "kulp"
+                        },
+                        new
+                        {
+                            Id = 1504,
+                            CityId = 21,
+                            Name = "Lice",
+                            Slug = "lice"
+                        },
+                        new
+                        {
+                            Id = 1624,
+                            CityId = 21,
+                            Name = "Silvan",
+                            Slug = "silvan"
+                        },
+                        new
+                        {
+                            Id = 2042,
+                            CityId = 21,
+                            Name = "Sur",
+                            Slug = "sur"
+                        },
+                        new
+                        {
+                            Id = 2043,
+                            CityId = 21,
+                            Name = "Yenişehir",
+                            Slug = "yenisehir"
+                        },
+                        new
+                        {
+                            Id = 1307,
+                            CityId = 22,
+                            Name = "Enez",
+                            Slug = "enez"
+                        },
+                        new
+                        {
+                            Id = 1385,
+                            CityId = 22,
+                            Name = "Havsa",
+                            Slug = "havsa"
+                        },
+                        new
+                        {
+                            Id = 1412,
+                            CityId = 22,
+                            Name = "İpsala",
+                            Slug = "ipsala"
+                        },
+                        new
+                        {
+                            Id = 1464,
+                            CityId = 22,
+                            Name = "Keşan",
+                            Slug = "kesan"
+                        },
+                        new
+                        {
+                            Id = 1502,
+                            CityId = 22,
+                            Name = "Lalapaşa",
+                            Slug = "lalapasa"
+                        },
+                        new
+                        {
+                            Id = 1523,
+                            CityId = 22,
+                            Name = "Meriç",
+                            Slug = "meric"
+                        },
+                        new
+                        {
+                            Id = 1295,
+                            CityId = 22,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1988,
+                            CityId = 22,
+                            Name = "Süloğlu",
+                            Slug = "suloglu"
+                        },
+                        new
+                        {
+                            Id = 1705,
+                            CityId = 22,
+                            Name = "Uzunköprü",
+                            Slug = "uzunkopru"
+                        },
+                        new
+                        {
+                            Id = 1110,
+                            CityId = 23,
+                            Name = "Ağın",
+                            Slug = "agin"
+                        },
+                        new
+                        {
+                            Id = 1873,
+                            CityId = 23,
+                            Name = "Alacakaya",
+                            Slug = "alacakaya"
+                        },
+                        new
+                        {
+                            Id = 1762,
+                            CityId = 23,
+                            Name = "Arıcak",
+                            Slug = "aricak"
+                        },
+                        new
+                        {
+                            Id = 1173,
+                            CityId = 23,
+                            Name = "Baskil",
+                            Slug = "baskil"
+                        },
+                        new
+                        {
+                            Id = 1438,
+                            CityId = 23,
+                            Name = "Karakoçan",
+                            Slug = "karakocan"
+                        },
+                        new
+                        {
+                            Id = 1455,
+                            CityId = 23,
+                            Name = "Keban",
+                            Slug = "keban"
+                        },
+                        new
+                        {
+                            Id = 1820,
+                            CityId = 23,
+                            Name = "Kovancılar",
+                            Slug = "kovancilar"
+                        },
+                        new
+                        {
+                            Id = 1506,
+                            CityId = 23,
+                            Name = "Maden",
+                            Slug = "maden"
+                        },
+                        new
+                        {
+                            Id = 1298,
+                            CityId = 23,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1566,
+                            CityId = 23,
+                            Name = "Palu",
+                            Slug = "palu"
+                        },
+                        new
+                        {
+                            Id = 1631,
+                            CityId = 23,
+                            Name = "Sivrice",
+                            Slug = "sivrice"
+                        },
+                        new
+                        {
+                            Id = 1243,
+                            CityId = 24,
+                            Name = "Çayırlı",
+                            Slug = "cayirli"
+                        },
+                        new
+                        {
+                            Id = 1406,
+                            CityId = 24,
+                            Name = "İliç",
+                            Slug = "ilic"
+                        },
+                        new
+                        {
+                            Id = 1459,
+                            CityId = 24,
+                            Name = "Kemah",
+                            Slug = "kemah"
+                        },
+                        new
+                        {
+                            Id = 1460,
+                            CityId = 24,
+                            Name = "Kemaliye",
+                            Slug = "kemaliye"
+                        },
+                        new
+                        {
+                            Id = 1318,
+                            CityId = 24,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1977,
+                            CityId = 24,
+                            Name = "Otlukbeli",
+                            Slug = "otlukbeli"
+                        },
+                        new
+                        {
+                            Id = 1583,
+                            CityId = 24,
+                            Name = "Refahiye",
+                            Slug = "refahiye"
+                        },
+                        new
+                        {
+                            Id = 1675,
+                            CityId = 24,
+                            Name = "Tercan",
+                            Slug = "tercan"
+                        },
+                        new
+                        {
+                            Id = 1853,
+                            CityId = 24,
+                            Name = "Üzümlü",
+                            Slug = "uzumlu"
+                        },
+                        new
+                        {
+                            Id = 1153,
+                            CityId = 25,
+                            Name = "Aşkale",
+                            Slug = "askale"
+                        },
+                        new
+                        {
+                            Id = 1945,
+                            CityId = 25,
+                            Name = "Aziziye",
+                            Slug = "aziziye"
+                        },
+                        new
+                        {
+                            Id = 1235,
+                            CityId = 25,
+                            Name = "Çat",
+                            Slug = "cat"
+                        },
+                        new
+                        {
+                            Id = 1392,
+                            CityId = 25,
+                            Name = "Hınıs",
+                            Slug = "hinis"
+                        },
+                        new
+                        {
+                            Id = 1396,
+                            CityId = 25,
+                            Name = "Horasan",
+                            Slug = "horasan"
+                        },
+                        new
+                        {
+                            Id = 1416,
+                            CityId = 25,
+                            Name = "İspir",
+                            Slug = "ispir"
+                        },
+                        new
+                        {
+                            Id = 1812,
+                            CityId = 25,
+                            Name = "Karaçoban",
+                            Slug = "karacoban"
+                        },
+                        new
+                        {
+                            Id = 1444,
+                            CityId = 25,
+                            Name = "Karayazı",
+                            Slug = "karayazi"
+                        },
+                        new
+                        {
+                            Id = 1967,
+                            CityId = 25,
+                            Name = "Köprüköy",
+                            Slug = "koprukoy"
+                        },
+                        new
+                        {
+                            Id = 1540,
+                            CityId = 25,
+                            Name = "Narman",
+                            Slug = "narman"
+                        },
+                        new
+                        {
+                            Id = 1550,
+                            CityId = 25,
+                            Name = "Oltu",
+                            Slug = "oltu"
+                        },
+                        new
+                        {
+                            Id = 1551,
+                            CityId = 25,
+                            Name = "Olur",
+                            Slug = "olur"
+                        },
+                        new
+                        {
+                            Id = 2044,
+                            CityId = 25,
+                            Name = "Palandöken",
+                            Slug = "palandoken"
+                        },
+                        new
+                        {
+                            Id = 1567,
+                            CityId = 25,
+                            Name = "Pasinler",
+                            Slug = "pasinler"
+                        },
+                        new
+                        {
+                            Id = 1865,
+                            CityId = 25,
+                            Name = "Pazaryolu",
+                            Slug = "pazaryolu"
+                        },
+                        new
+                        {
+                            Id = 1657,
+                            CityId = 25,
+                            Name = "Şenkaya",
+                            Slug = "senkaya"
+                        },
+                        new
+                        {
+                            Id = 1674,
+                            CityId = 25,
+                            Name = "Tekman",
+                            Slug = "tekman"
+                        },
+                        new
+                        {
+                            Id = 1683,
+                            CityId = 25,
+                            Name = "Tortum",
+                            Slug = "tortum"
+                        },
+                        new
+                        {
+                            Id = 1851,
+                            CityId = 25,
+                            Name = "Uzundere",
+                            Slug = "uzundere"
+                        },
+                        new
+                        {
+                            Id = 2045,
+                            CityId = 25,
+                            Name = "Yakutiye",
+                            Slug = "yakutiye"
+                        },
+                        new
+                        {
+                            Id = 1759,
+                            CityId = 26,
+                            Name = "Alpu",
+                            Slug = "alpu"
+                        },
+                        new
+                        {
+                            Id = 1777,
+                            CityId = 26,
+                            Name = "Beylikova",
+                            Slug = "beylikova"
+                        },
+                        new
+                        {
+                            Id = 1255,
+                            CityId = 26,
+                            Name = "Çifteler",
+                            Slug = "cifteler"
+                        },
+                        new
+                        {
+                            Id = 1934,
+                            CityId = 26,
+                            Name = "Günyüzü",
+                            Slug = "gunyuzu"
+                        },
+                        new
+                        {
+                            Id = 1939,
+                            CityId = 26,
+                            Name = "Han",
+                            Slug = "han"
+                        },
+                        new
+                        {
+                            Id = 1808,
+                            CityId = 26,
+                            Name = "İnönü",
+                            Slug = "inonu"
+                        },
+                        new
+                        {
+                            Id = 1508,
+                            CityId = 26,
+                            Name = "Mahmudiye",
+                            Slug = "mahmudiye"
+                        },
+                        new
+                        {
+                            Id = 1973,
+                            CityId = 26,
+                            Name = "Mihalgazi",
+                            Slug = "mihalgazi"
+                        },
+                        new
+                        {
+                            Id = 1527,
+                            CityId = 26,
+                            Name = "Mihalıççık",
+                            Slug = "mihaliccik"
+                        },
+                        new
+                        {
+                            Id = 2046,
+                            CityId = 26,
+                            Name = "Odunpazarı",
+                            Slug = "odunpazari"
+                        },
+                        new
+                        {
+                            Id = 1599,
+                            CityId = 26,
+                            Name = "Sarıcakaya",
+                            Slug = "saricakaya"
+                        },
+                        new
+                        {
+                            Id = 1618,
+                            CityId = 26,
+                            Name = "Seyitgazi",
+                            Slug = "seyitgazi"
+                        },
+                        new
+                        {
+                            Id = 1632,
+                            CityId = 26,
+                            Name = "Sivrihisar",
+                            Slug = "sivrihisar"
+                        },
+                        new
+                        {
+                            Id = 2047,
+                            CityId = 26,
+                            Name = "Tepebaşı",
+                            Slug = "tepebasi"
+                        },
+                        new
+                        {
+                            Id = 1139,
+                            CityId = 27,
+                            Name = "Araban",
+                            Slug = "araban"
+                        },
+                        new
+                        {
+                            Id = 1415,
+                            CityId = 27,
+                            Name = "İslahiye",
+                            Slug = "islahiye"
+                        },
+                        new
+                        {
+                            Id = 1956,
+                            CityId = 27,
+                            Name = "Karkamış",
+                            Slug = "karkamis"
+                        },
+                        new
+                        {
+                            Id = 1546,
+                            CityId = 27,
+                            Name = "Nizip",
+                            Slug = "nizip"
+                        },
+                        new
+                        {
+                            Id = 1974,
+                            CityId = 27,
+                            Name = "Nurdağı",
+                            Slug = "nurdagi"
+                        },
+                        new
+                        {
+                            Id = 1549,
+                            CityId = 27,
+                            Name = "Oğuzeli",
+                            Slug = "oguzeli"
+                        },
+                        new
+                        {
+                            Id = 1841,
+                            CityId = 27,
+                            Name = "Şahinbey",
+                            Slug = "sahinbey"
+                        },
+                        new
+                        {
+                            Id = 1844,
+                            CityId = 27,
+                            Name = "Şehitkamil",
+                            Slug = "sehitkamil"
+                        },
+                        new
+                        {
+                            Id = 1720,
+                            CityId = 27,
+                            Name = "Yavuzeli",
+                            Slug = "yavuzeli"
+                        },
+                        new
+                        {
+                            Id = 1133,
+                            CityId = 28,
+                            Name = "Alucra",
+                            Slug = "alucra"
+                        },
+                        new
+                        {
+                            Id = 1212,
+                            CityId = 28,
+                            Name = "Bulancak",
+                            Slug = "bulancak"
+                        },
+                        new
+                        {
+                            Id = 1893,
+                            CityId = 28,
+                            Name = "Çamoluk",
+                            Slug = "camoluk"
+                        },
+                        new
+                        {
+                            Id = 1894,
+                            CityId = 28,
+                            Name = "Çanakçı",
+                            Slug = "canakci"
+                        },
+                        new
+                        {
+                            Id = 1272,
+                            CityId = 28,
+                            Name = "Dereli",
+                            Slug = "dereli"
+                        },
+                        new
+                        {
+                            Id = 1912,
+                            CityId = 28,
+                            Name = "Doğankent",
+                            Slug = "dogankent"
+                        },
+                        new
+                        {
+                            Id = 1320,
+                            CityId = 28,
+                            Name = "Espiye",
+                            Slug = "espiye"
+                        },
+                        new
+                        {
+                            Id = 1324,
+                            CityId = 28,
+                            Name = "Eynesil",
+                            Slug = "eynesil"
+                        },
+                        new
+                        {
+                            Id = 1361,
+                            CityId = 28,
+                            Name = "Görele",
+                            Slug = "gorele"
+                        },
+                        new
+                        {
+                            Id = 1930,
+                            CityId = 28,
+                            Name = "Güce",
+                            Slug = "guce"
+                        },
+                        new
+                        {
+                            Id = 1465,
+                            CityId = 28,
+                            Name = "Keşap",
+                            Slug = "kesap"
+                        },
+                        new
+                        {
+                            Id = 1352,
+                            CityId = 28,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1837,
+                            CityId = 28,
+                            Name = "Piraziz",
+                            Slug = "piraziz"
+                        },
+                        new
+                        {
+                            Id = 1654,
+                            CityId = 28,
+                            Name = "Şebinkarahisar",
+                            Slug = "sebinkarahisar"
+                        },
+                        new
+                        {
+                            Id = 1678,
+                            CityId = 28,
+                            Name = "Tirebolu",
+                            Slug = "tirebolu"
+                        },
+                        new
+                        {
+                            Id = 1854,
+                            CityId = 28,
+                            Name = "Yağlıdere",
+                            Slug = "yaglidere"
+                        },
+                        new
+                        {
+                            Id = 1458,
+                            CityId = 29,
+                            Name = "Kelkit",
+                            Slug = "kelkit"
+                        },
+                        new
+                        {
+                            Id = 1822,
+                            CityId = 29,
+                            Name = "Köse",
+                            Slug = "kose"
+                        },
+                        new
+                        {
+                            Id = 1971,
+                            CityId = 29,
+                            Name = "Kürtün",
+                            Slug = "kurtun"
+                        },
+                        new
+                        {
+                            Id = 1369,
+                            CityId = 29,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1660,
+                            CityId = 29,
+                            Name = "Şiran",
+                            Slug = "siran"
+                        },
+                        new
+                        {
+                            Id = 1684,
+                            CityId = 29,
+                            Name = "Torul",
+                            Slug = "torul"
+                        },
+                        new
+                        {
+                            Id = 1261,
+                            CityId = 30,
+                            Name = "Çukurca",
+                            Slug = "cukurca"
+                        },
+                        new
+                        {
+                            Id = 2107,
+                            CityId = 30,
+                            Name = "Derecik",
+                            Slug = "derecik"
+                        },
+                        new
+                        {
+                            Id = 1377,
+                            CityId = 30,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1656,
+                            CityId = 30,
+                            Name = "Şemdinli",
+                            Slug = "semdinli"
+                        },
+                        new
+                        {
+                            Id = 1737,
+                            CityId = 30,
+                            Name = "Yüksekova",
+                            Slug = "yuksekova"
+                        },
+                        new
+                        {
+                            Id = 1131,
+                            CityId = 31,
+                            Name = "Altınözü",
+                            Slug = "altinozu"
+                        },
+                        new
+                        {
+                            Id = 2080,
+                            CityId = 31,
+                            Name = "Antakya",
+                            Slug = "antakya"
+                        },
+                        new
+                        {
+                            Id = 2081,
+                            CityId = 31,
+                            Name = "Arsuz",
+                            Slug = "arsuz"
+                        },
+                        new
+                        {
+                            Id = 1887,
+                            CityId = 31,
+                            Name = "Belen",
+                            Slug = "belen"
+                        },
+                        new
+                        {
+                            Id = 2082,
+                            CityId = 31,
+                            Name = "Defne",
+                            Slug = "defne"
+                        },
+                        new
+                        {
+                            Id = 1289,
+                            CityId = 31,
+                            Name = "Dörtyol",
+                            Slug = "dortyol"
+                        },
+                        new
+                        {
+                            Id = 1792,
+                            CityId = 31,
+                            Name = "Erzin",
+                            Slug = "erzin"
+                        },
+                        new
+                        {
+                            Id = 1382,
+                            CityId = 31,
+                            Name = "Hassa",
+                            Slug = "hassa"
+                        },
+                        new
+                        {
+                            Id = 1413,
+                            CityId = 31,
+                            Name = "İskenderun",
+                            Slug = "iskenderun"
+                        },
+                        new
+                        {
+                            Id = 1468,
+                            CityId = 31,
+                            Name = "Kırıkhan",
+                            Slug = "kirikhan"
+                        },
+                        new
+                        {
+                            Id = 1970,
+                            CityId = 31,
+                            Name = "Kumlu",
+                            Slug = "kumlu"
+                        },
+                        new
+                        {
+                            Id = 2083,
+                            CityId = 31,
+                            Name = "Payas",
+                            Slug = "payas"
+                        },
+                        new
+                        {
+                            Id = 1585,
+                            CityId = 31,
+                            Name = "Reyhanlı",
+                            Slug = "reyhanli"
+                        },
+                        new
+                        {
+                            Id = 1591,
+                            CityId = 31,
+                            Name = "Samandağ",
+                            Slug = "samandag"
+                        },
+                        new
+                        {
+                            Id = 1721,
+                            CityId = 31,
+                            Name = "Yayladağı",
+                            Slug = "yayladagi"
+                        },
+                        new
+                        {
+                            Id = 1755,
+                            CityId = 32,
+                            Name = "Aksu",
+                            Slug = "aksu"
+                        },
+                        new
+                        {
+                            Id = 1154,
+                            CityId = 32,
+                            Name = "Atabey",
+                            Slug = "atabey"
+                        },
+                        new
+                        {
+                            Id = 1297,
+                            CityId = 32,
+                            Name = "Eğirdir",
+                            Slug = "egirdir"
+                        },
+                        new
+                        {
+                            Id = 1341,
+                            CityId = 32,
+                            Name = "Gelendost",
+                            Slug = "gelendost"
+                        },
+                        new
+                        {
+                            Id = 1929,
+                            CityId = 32,
+                            Name = "Gönen",
+                            Slug = "gonen"
+                        },
+                        new
+                        {
+                            Id = 1456,
+                            CityId = 32,
+                            Name = "Keçiborlu",
+                            Slug = "keciborlu"
+                        },
+                        new
+                        {
+                            Id = 1401,
+                            CityId = 32,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1651,
+                            CityId = 32,
+                            Name = "Şarkikaraağaç",
+                            Slug = "sarkikaraagac"
+                        },
+                        new
+                        {
+                            Id = 1615,
+                            CityId = 32,
+                            Name = "Senirkent",
+                            Slug = "senirkent"
+                        },
+                        new
+                        {
+                            Id = 1648,
+                            CityId = 32,
+                            Name = "Sütçüler",
+                            Slug = "sutculer"
+                        },
+                        new
+                        {
+                            Id = 1699,
+                            CityId = 32,
+                            Name = "Uluborlu",
+                            Slug = "uluborlu"
+                        },
+                        new
+                        {
+                            Id = 1717,
+                            CityId = 32,
+                            Name = "Yalvaç",
+                            Slug = "yalvac"
+                        },
+                        new
+                        {
+                            Id = 2001,
+                            CityId = 32,
+                            Name = "Yenişarbademli",
+                            Slug = "yenisarbademli"
+                        },
+                        new
+                        {
+                            Id = 2064,
+                            CityId = 33,
+                            Name = "Akdeniz",
+                            Slug = "akdeniz"
+                        },
+                        new
+                        {
+                            Id = 1135,
+                            CityId = 33,
+                            Name = "Anamur",
+                            Slug = "anamur"
+                        },
+                        new
+                        {
+                            Id = 1766,
+                            CityId = 33,
+                            Name = "Aydıncık",
+                            Slug = "aydincik"
+                        },
+                        new
+                        {
+                            Id = 1779,
+                            CityId = 33,
+                            Name = "Bozyazı",
+                            Slug = "bozyazi"
+                        },
+                        new
+                        {
+                            Id = 1892,
+                            CityId = 33,
+                            Name = "Çamlıyayla",
+                            Slug = "camliyayla"
+                        },
+                        new
+                        {
+                            Id = 1311,
+                            CityId = 33,
+                            Name = "Erdemli",
+                            Slug = "erdemli"
+                        },
+                        new
+                        {
+                            Id = 1366,
+                            CityId = 33,
+                            Name = "Gülnar",
+                            Slug = "gulnar"
+                        },
+                        new
+                        {
+                            Id = 2065,
+                            CityId = 33,
+                            Name = "Mezitli",
+                            Slug = "mezitli"
+                        },
+                        new
+                        {
+                            Id = 1536,
+                            CityId = 33,
+                            Name = "Mut",
+                            Slug = "mut"
+                        },
+                        new
+                        {
+                            Id = 1621,
+                            CityId = 33,
+                            Name = "Silifke",
+                            Slug = "silifke"
+                        },
+                        new
+                        {
+                            Id = 1665,
+                            CityId = 33,
+                            Name = "Tarsus",
+                            Slug = "tarsus"
+                        },
+                        new
+                        {
+                            Id = 2066,
+                            CityId = 33,
+                            Name = "Toroslar",
+                            Slug = "toroslar"
+                        },
+                        new
+                        {
+                            Id = 2067,
+                            CityId = 33,
+                            Name = "Yenişehir",
+                            Slug = "yenisehir"
+                        },
+                        new
+                        {
+                            Id = 1103,
+                            CityId = 34,
+                            Name = "Adalar",
+                            Slug = "adalar"
+                        },
+                        new
+                        {
+                            Id = 2048,
+                            CityId = 34,
+                            Name = "Arnavutköy",
+                            Slug = "arnavutkoy"
+                        },
+                        new
+                        {
+                            Id = 2049,
+                            CityId = 34,
+                            Name = "Ataşehir",
+                            Slug = "atasehir"
+                        },
+                        new
+                        {
+                            Id = 2003,
+                            CityId = 34,
+                            Name = "Avcılar",
+                            Slug = "avcilar"
+                        },
+                        new
+                        {
+                            Id = 2004,
+                            CityId = 34,
+                            Name = "Bağcılar",
+                            Slug = "bagcilar"
+                        },
+                        new
+                        {
+                            Id = 2005,
+                            CityId = 34,
+                            Name = "Bahçelievler",
+                            Slug = "bahcelievler"
+                        },
+                        new
+                        {
+                            Id = 1166,
+                            CityId = 34,
+                            Name = "Bakırköy",
+                            Slug = "bakirkoy"
+                        },
+                        new
+                        {
+                            Id = 2050,
+                            CityId = 34,
+                            Name = "Başakşehir",
+                            Slug = "basaksehir"
+                        },
+                        new
+                        {
+                            Id = 1886,
+                            CityId = 34,
+                            Name = "Bayrampaşa",
+                            Slug = "bayrampasa"
+                        },
+                        new
+                        {
+                            Id = 1183,
+                            CityId = 34,
+                            Name = "Beşiktaş",
+                            Slug = "besiktas"
+                        },
+                        new
+                        {
+                            Id = 1185,
+                            CityId = 34,
+                            Name = "Beykoz",
+                            Slug = "beykoz"
+                        },
+                        new
+                        {
+                            Id = 2051,
+                            CityId = 34,
+                            Name = "Beylikdüzü",
+                            Slug = "beylikduzu"
+                        },
+                        new
+                        {
+                            Id = 1186,
+                            CityId = 34,
+                            Name = "Beyoğlu",
+                            Slug = "beyoglu"
+                        },
+                        new
+                        {
+                            Id = 1782,
+                            CityId = 34,
+                            Name = "Büyükçekmece",
+                            Slug = "buyukcekmece"
+                        },
+                        new
+                        {
+                            Id = 1237,
+                            CityId = 34,
+                            Name = "Çatalca",
+                            Slug = "catalca"
+                        },
+                        new
+                        {
+                            Id = 2052,
+                            CityId = 34,
+                            Name = "Çekmeköy",
+                            Slug = "cekmekoy"
+                        },
+                        new
+                        {
+                            Id = 2016,
+                            CityId = 34,
+                            Name = "Esenler",
+                            Slug = "esenler"
+                        },
+                        new
+                        {
+                            Id = 2053,
+                            CityId = 34,
+                            Name = "Esenyurt",
+                            Slug = "esenyurt"
+                        },
+                        new
+                        {
+                            Id = 1325,
+                            CityId = 34,
+                            Name = "Eyüpsultan",
+                            Slug = "eyupsultan"
+                        },
+                        new
+                        {
+                            Id = 1327,
+                            CityId = 34,
+                            Name = "Fatih",
+                            Slug = "fatih"
+                        },
+                        new
+                        {
+                            Id = 1336,
+                            CityId = 34,
+                            Name = "Gaziosmanpaşa",
+                            Slug = "gaziosmanpasa"
+                        },
+                        new
+                        {
+                            Id = 2010,
+                            CityId = 34,
+                            Name = "Güngören",
+                            Slug = "gungoren"
+                        },
+                        new
+                        {
+                            Id = 1421,
+                            CityId = 34,
+                            Name = "Kadıköy",
+                            Slug = "kadikoy"
+                        },
+                        new
+                        {
+                            Id = 1810,
+                            CityId = 34,
+                            Name = "Kağıthane",
+                            Slug = "kagithane"
+                        },
+                        new
+                        {
+                            Id = 1449,
+                            CityId = 34,
+                            Name = "Kartal",
+                            Slug = "kartal"
+                        },
+                        new
+                        {
+                            Id = 1823,
+                            CityId = 34,
+                            Name = "Küçükçekmece",
+                            Slug = "kucukcekmece"
+                        },
+                        new
+                        {
+                            Id = 2012,
+                            CityId = 34,
+                            Name = "Maltepe",
+                            Slug = "maltepe"
+                        },
+                        new
+                        {
+                            Id = 1835,
+                            CityId = 34,
+                            Name = "Pendik",
+                            Slug = "pendik"
+                        },
+                        new
+                        {
+                            Id = 2054,
+                            CityId = 34,
+                            Name = "Sancaktepe",
+                            Slug = "sancaktepe"
+                        },
+                        new
+                        {
+                            Id = 1604,
+                            CityId = 34,
+                            Name = "Sarıyer",
+                            Slug = "sariyer"
+                        },
+                        new
+                        {
+                            Id = 1659,
+                            CityId = 34,
+                            Name = "Şile",
+                            Slug = "sile"
+                        },
+                        new
+                        {
+                            Id = 1622,
+                            CityId = 34,
+                            Name = "Silivri",
+                            Slug = "silivri"
+                        },
+                        new
+                        {
+                            Id = 1663,
+                            CityId = 34,
+                            Name = "Şişli",
+                            Slug = "sisli"
+                        },
+                        new
+                        {
+                            Id = 2014,
+                            CityId = 34,
+                            Name = "Sultanbeyli",
+                            Slug = "sultanbeyli"
+                        },
+                        new
+                        {
+                            Id = 2055,
+                            CityId = 34,
+                            Name = "Sultangazi",
+                            Slug = "sultangazi"
+                        },
+                        new
+                        {
+                            Id = 2015,
+                            CityId = 34,
+                            Name = "Tuzla",
+                            Slug = "tuzla"
+                        },
+                        new
+                        {
+                            Id = 1852,
+                            CityId = 34,
+                            Name = "Ümraniye",
+                            Slug = "umraniye"
+                        },
+                        new
+                        {
+                            Id = 1708,
+                            CityId = 34,
+                            Name = "Üsküdar",
+                            Slug = "uskudar"
+                        },
+                        new
+                        {
+                            Id = 1739,
+                            CityId = 34,
+                            Name = "Zeytinburnu",
+                            Slug = "zeytinburnu"
+                        },
+                        new
+                        {
+                            Id = 1128,
+                            CityId = 35,
+                            Name = "Aliağa",
+                            Slug = "aliaga"
+                        },
+                        new
+                        {
+                            Id = 2006,
+                            CityId = 35,
+                            Name = "Balçova",
+                            Slug = "balcova"
+                        },
+                        new
+                        {
+                            Id = 1178,
+                            CityId = 35,
+                            Name = "Bayındır",
+                            Slug = "bayindir"
+                        },
+                        new
+                        {
+                            Id = 2056,
+                            CityId = 35,
+                            Name = "Bayraklı",
+                            Slug = "bayrakli"
+                        },
+                        new
+                        {
+                            Id = 1181,
+                            CityId = 35,
+                            Name = "Bergama",
+                            Slug = "bergama"
+                        },
+                        new
+                        {
+                            Id = 1776,
+                            CityId = 35,
+                            Name = "Beydağ",
+                            Slug = "beydag"
+                        },
+                        new
+                        {
+                            Id = 1203,
+                            CityId = 35,
+                            Name = "Bornova",
+                            Slug = "bornova"
+                        },
+                        new
+                        {
+                            Id = 1780,
+                            CityId = 35,
+                            Name = "Buca",
+                            Slug = "buca"
+                        },
+                        new
+                        {
+                            Id = 1251,
+                            CityId = 35,
+                            Name = "Çeşme",
+                            Slug = "cesme"
+                        },
+                        new
+                        {
+                            Id = 2007,
+                            CityId = 35,
+                            Name = "Çiğli",
+                            Slug = "cigli"
+                        },
+                        new
+                        {
+                            Id = 1280,
+                            CityId = 35,
+                            Name = "Dikili",
+                            Slug = "dikili"
+                        },
+                        new
+                        {
+                            Id = 1334,
+                            CityId = 35,
+                            Name = "Foça",
+                            Slug = "foca"
+                        },
+                        new
+                        {
+                            Id = 2009,
+                            CityId = 35,
+                            Name = "Gaziemir",
+                            Slug = "gaziemir"
+                        },
+                        new
+                        {
+                            Id = 2018,
+                            CityId = 35,
+                            Name = "Güzelbahçe",
+                            Slug = "guzelbahce"
+                        },
+                        new
+                        {
+                            Id = 2057,
+                            CityId = 35,
+                            Name = "Karabağlar",
+                            Slug = "karabaglar"
+                        },
+                        new
+                        {
+                            Id = 1432,
+                            CityId = 35,
+                            Name = "Karaburun",
+                            Slug = "karaburun"
+                        },
+                        new
+                        {
+                            Id = 1448,
+                            CityId = 35,
+                            Name = "Karşıyaka",
+                            Slug = "karsiyaka"
+                        },
+                        new
+                        {
+                            Id = 1461,
+                            CityId = 35,
+                            Name = "Kemalpaşa",
+                            Slug = "kemalpasa"
+                        },
+                        new
+                        {
+                            Id = 1467,
+                            CityId = 35,
+                            Name = "Kınık",
+                            Slug = "kinik"
+                        },
+                        new
+                        {
+                            Id = 1477,
+                            CityId = 35,
+                            Name = "Kiraz",
+                            Slug = "kiraz"
+                        },
+                        new
+                        {
+                            Id = 1819,
+                            CityId = 35,
+                            Name = "Konak",
+                            Slug = "konak"
+                        },
+                        new
+                        {
+                            Id = 1826,
+                            CityId = 35,
+                            Name = "Menderes",
+                            Slug = "menderes"
+                        },
+                        new
+                        {
+                            Id = 1521,
+                            CityId = 35,
+                            Name = "Menemen",
+                            Slug = "menemen"
+                        },
+                        new
+                        {
+                            Id = 2013,
+                            CityId = 35,
+                            Name = "Narlıdere",
+                            Slug = "narlidere"
+                        },
+                        new
+                        {
+                            Id = 1563,
+                            CityId = 35,
+                            Name = "Ödemiş",
+                            Slug = "odemis"
+                        },
+                        new
+                        {
+                            Id = 1611,
+                            CityId = 35,
+                            Name = "Seferihisar",
+                            Slug = "seferihisar"
+                        },
+                        new
+                        {
+                            Id = 1612,
+                            CityId = 35,
+                            Name = "Selçuk",
+                            Slug = "selcuk"
+                        },
+                        new
+                        {
+                            Id = 1677,
+                            CityId = 35,
+                            Name = "Tire",
+                            Slug = "tire"
+                        },
+                        new
+                        {
+                            Id = 1682,
+                            CityId = 35,
+                            Name = "Torbalı",
+                            Slug = "torbali"
+                        },
+                        new
+                        {
+                            Id = 1703,
+                            CityId = 35,
+                            Name = "Urla",
+                            Slug = "urla"
+                        },
+                        new
+                        {
+                            Id = 1756,
+                            CityId = 36,
+                            Name = "Akyaka",
+                            Slug = "akyaka"
+                        },
+                        new
+                        {
+                            Id = 1149,
+                            CityId = 36,
+                            Name = "Arpaçay",
+                            Slug = "arpacay"
+                        },
+                        new
+                        {
+                            Id = 1279,
+                            CityId = 36,
+                            Name = "Digor",
+                            Slug = "digor"
+                        },
+                        new
+                        {
+                            Id = 1424,
+                            CityId = 36,
+                            Name = "Kağızman",
+                            Slug = "kagizman"
+                        },
+                        new
+                        {
+                            Id = 1447,
+                            CityId = 36,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1601,
+                            CityId = 36,
+                            Name = "Sarıkamış",
+                            Slug = "sarikamis"
+                        },
+                        new
+                        {
+                            Id = 1614,
+                            CityId = 36,
+                            Name = "Selim",
+                            Slug = "selim"
+                        },
+                        new
+                        {
+                            Id = 1645,
+                            CityId = 36,
+                            Name = "Susuz",
+                            Slug = "susuz"
+                        },
+                        new
+                        {
+                            Id = 1101,
+                            CityId = 37,
+                            Name = "Abana",
+                            Slug = "abana"
+                        },
+                        new
+                        {
+                            Id = 1867,
+                            CityId = 37,
+                            Name = "Ağlı",
+                            Slug = "agli"
+                        },
+                        new
+                        {
+                            Id = 1140,
+                            CityId = 37,
+                            Name = "Araç",
+                            Slug = "arac"
+                        },
+                        new
+                        {
+                            Id = 1162,
+                            CityId = 37,
+                            Name = "Azdavay",
+                            Slug = "azdavay"
+                        },
+                        new
+                        {
+                            Id = 1208,
+                            CityId = 37,
+                            Name = "Bozkurt",
+                            Slug = "bozkurt"
+                        },
+                        new
+                        {
+                            Id = 1238,
+                            CityId = 37,
+                            Name = "Çatalzeytin",
+                            Slug = "catalzeytin"
+                        },
+                        new
+                        {
+                            Id = 1221,
+                            CityId = 37,
+                            Name = "Cide",
+                            Slug = "cide"
+                        },
+                        new
+                        {
+                            Id = 1264,
+                            CityId = 37,
+                            Name = "Daday",
+                            Slug = "daday"
+                        },
+                        new
+                        {
+                            Id = 1277,
+                            CityId = 37,
+                            Name = "Devrekani",
+                            Slug = "devrekani"
+                        },
+                        new
+                        {
+                            Id = 1915,
+                            CityId = 37,
+                            Name = "Doğanyurt",
+                            Slug = "doganyurt"
+                        },
+                        new
+                        {
+                            Id = 1940,
+                            CityId = 37,
+                            Name = "Hanönü",
+                            Slug = "hanonu"
+                        },
+                        new
+                        {
+                            Id = 1805,
+                            CityId = 37,
+                            Name = "İhsangazi",
+                            Slug = "ihsangazi"
+                        },
+                        new
+                        {
+                            Id = 1410,
+                            CityId = 37,
+                            Name = "İnebolu",
+                            Slug = "inebolu"
+                        },
+                        new
+                        {
+                            Id = 1499,
+                            CityId = 37,
+                            Name = "Küre",
+                            Slug = "kure"
+                        },
+                        new
+                        {
+                            Id = 1450,
+                            CityId = 37,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1836,
+                            CityId = 37,
+                            Name = "Pınarbaşı",
+                            Slug = "pinarbasi"
+                        },
+                        new
+                        {
+                            Id = 1845,
+                            CityId = 37,
+                            Name = "Şenpazar",
+                            Slug = "senpazar"
+                        },
+                        new
+                        {
+                            Id = 1984,
+                            CityId = 37,
+                            Name = "Seydiler",
+                            Slug = "seydiler"
+                        },
+                        new
+                        {
+                            Id = 1666,
+                            CityId = 37,
+                            Name = "Taşköprü",
+                            Slug = "taskopru"
+                        },
+                        new
+                        {
+                            Id = 1685,
+                            CityId = 37,
+                            Name = "Tosya",
+                            Slug = "tosya"
+                        },
+                        new
+                        {
+                            Id = 1752,
+                            CityId = 38,
+                            Name = "Akkışla",
+                            Slug = "akkisla"
+                        },
+                        new
+                        {
+                            Id = 1218,
+                            CityId = 38,
+                            Name = "Bünyan",
+                            Slug = "bunyan"
+                        },
+                        new
+                        {
+                            Id = 1275,
+                            CityId = 38,
+                            Name = "Develi",
+                            Slug = "develi"
+                        },
+                        new
+                        {
+                            Id = 1330,
+                            CityId = 38,
+                            Name = "Felahiye",
+                            Slug = "felahiye"
+                        },
+                        new
+                        {
+                            Id = 1936,
+                            CityId = 38,
+                            Name = "Hacılar",
+                            Slug = "hacilar"
+                        },
+                        new
+                        {
+                            Id = 1409,
+                            CityId = 38,
+                            Name = "İncesu",
+                            Slug = "incesu"
+                        },
+                        new
+                        {
+                            Id = 1863,
+                            CityId = 38,
+                            Name = "Kocasinan",
+                            Slug = "kocasinan"
+                        },
+                        new
+                        {
+                            Id = 1864,
+                            CityId = 38,
+                            Name = "Melikgazi",
+                            Slug = "melikgazi"
+                        },
+                        new
+                        {
+                            Id = 1978,
+                            CityId = 38,
+                            Name = "Özvatan",
+                            Slug = "ozvatan"
+                        },
+                        new
+                        {
+                            Id = 1576,
+                            CityId = 38,
+                            Name = "Pınarbaşı",
+                            Slug = "pinarbasi"
+                        },
+                        new
+                        {
+                            Id = 1603,
+                            CityId = 38,
+                            Name = "Sarıoğlan",
+                            Slug = "sarioglan"
+                        },
+                        new
+                        {
+                            Id = 1605,
+                            CityId = 38,
+                            Name = "Sarız",
+                            Slug = "sariz"
+                        },
+                        new
+                        {
+                            Id = 1846,
+                            CityId = 38,
+                            Name = "Talas",
+                            Slug = "talas"
+                        },
+                        new
+                        {
+                            Id = 1680,
+                            CityId = 38,
+                            Name = "Tomarza",
+                            Slug = "tomarza"
+                        },
+                        new
+                        {
+                            Id = 1715,
+                            CityId = 38,
+                            Name = "Yahyalı",
+                            Slug = "yahyali"
+                        },
+                        new
+                        {
+                            Id = 1727,
+                            CityId = 38,
+                            Name = "Yeşilhisar",
+                            Slug = "yesilhisar"
+                        },
+                        new
+                        {
+                            Id = 1163,
+                            CityId = 39,
+                            Name = "Babaeski",
+                            Slug = "babaeski"
+                        },
+                        new
+                        {
+                            Id = 1270,
+                            CityId = 39,
+                            Name = "Demirköy",
+                            Slug = "demirkoy"
+                        },
+                        new
+                        {
+                            Id = 1480,
+                            CityId = 39,
+                            Name = "Kofçaz",
+                            Slug = "kofcaz"
+                        },
+                        new
+                        {
+                            Id = 1505,
+                            CityId = 39,
+                            Name = "Lüleburgaz",
+                            Slug = "luleburgaz"
+                        },
+                        new
+                        {
+                            Id = 1471,
+                            CityId = 39,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1572,
+                            CityId = 39,
+                            Name = "Pehlivanköy",
+                            Slug = "pehlivankoy"
+                        },
+                        new
+                        {
+                            Id = 1577,
+                            CityId = 39,
+                            Name = "Pınarhisar",
+                            Slug = "pinarhisar"
+                        },
+                        new
+                        {
+                            Id = 1714,
+                            CityId = 39,
+                            Name = "Vize",
+                            Slug = "vize"
+                        },
+                        new
+                        {
+                            Id = 1869,
+                            CityId = 40,
+                            Name = "Akçakent",
+                            Slug = "akcakent"
+                        },
+                        new
+                        {
+                            Id = 1754,
+                            CityId = 40,
+                            Name = "Akpınar",
+                            Slug = "akpinar"
+                        },
+                        new
+                        {
+                            Id = 1890,
+                            CityId = 40,
+                            Name = "Boztepe",
+                            Slug = "boztepe"
+                        },
+                        new
+                        {
+                            Id = 1254,
+                            CityId = 40,
+                            Name = "Çiçekdağı",
+                            Slug = "cicekdagi"
+                        },
+                        new
+                        {
+                            Id = 1429,
+                            CityId = 40,
+                            Name = "Kaman",
+                            Slug = "kaman"
+                        },
+                        new
+                        {
+                            Id = 1472,
+                            CityId = 40,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1529,
+                            CityId = 40,
+                            Name = "Mucur",
+                            Slug = "mucur"
+                        },
+                        new
+                        {
+                            Id = 2058,
+                            CityId = 41,
+                            Name = "Başiskele",
+                            Slug = "basiskele"
+                        },
+                        new
+                        {
+                            Id = 2059,
+                            CityId = 41,
+                            Name = "Çayırova",
+                            Slug = "cayirova"
+                        },
+                        new
+                        {
+                            Id = 2060,
+                            CityId = 41,
+                            Name = "Darıca",
+                            Slug = "darica"
+                        },
+                        new
+                        {
+                            Id = 2030,
+                            CityId = 41,
+                            Name = "Derince",
+                            Slug = "derince"
+                        },
+                        new
+                        {
+                            Id = 2061,
+                            CityId = 41,
+                            Name = "Dilovası",
+                            Slug = "dilovasi"
+                        },
+                        new
+                        {
+                            Id = 1338,
+                            CityId = 41,
+                            Name = "Gebze",
+                            Slug = "gebze"
+                        },
+                        new
+                        {
+                            Id = 1355,
+                            CityId = 41,
+                            Name = "Gölcük",
+                            Slug = "golcuk"
+                        },
+                        new
+                        {
+                            Id = 2062,
+                            CityId = 41,
+                            Name = "İzmit",
+                            Slug = "izmit"
+                        },
+                        new
+                        {
+                            Id = 1430,
+                            CityId = 41,
+                            Name = "Kandıra",
+                            Slug = "kandira"
+                        },
+                        new
+                        {
+                            Id = 1440,
+                            CityId = 41,
+                            Name = "Karamürsel",
+                            Slug = "karamursel"
+                        },
+                        new
+                        {
+                            Id = 2063,
+                            CityId = 41,
+                            Name = "Kartepe",
+                            Slug = "kartepe"
+                        },
+                        new
+                        {
+                            Id = 1821,
+                            CityId = 41,
+                            Name = "Körfez",
+                            Slug = "korfez"
+                        },
+                        new
+                        {
+                            Id = 1868,
+                            CityId = 42,
+                            Name = "Ahırlı",
+                            Slug = "ahirli"
+                        },
+                        new
+                        {
+                            Id = 1753,
+                            CityId = 42,
+                            Name = "Akören",
+                            Slug = "akoren"
+                        },
+                        new
+                        {
+                            Id = 1122,
+                            CityId = 42,
+                            Name = "Akşehir",
+                            Slug = "aksehir"
+                        },
+                        new
+                        {
+                            Id = 1760,
+                            CityId = 42,
+                            Name = "Altınekin",
+                            Slug = "altinekin"
+                        },
+                        new
+                        {
+                            Id = 1188,
+                            CityId = 42,
+                            Name = "Beyşehir",
+                            Slug = "beysehir"
+                        },
+                        new
+                        {
+                            Id = 1207,
+                            CityId = 42,
+                            Name = "Bozkır",
+                            Slug = "bozkir"
+                        },
+                        new
+                        {
+                            Id = 1902,
+                            CityId = 42,
+                            Name = "Çeltik",
+                            Slug = "celtik"
+                        },
+                        new
+                        {
+                            Id = 1222,
+                            CityId = 42,
+                            Name = "Cihanbeyli",
+                            Slug = "cihanbeyli"
+                        },
+                        new
+                        {
+                            Id = 1262,
+                            CityId = 42,
+                            Name = "Çumra",
+                            Slug = "cumra"
+                        },
+                        new
+                        {
+                            Id = 1907,
+                            CityId = 42,
+                            Name = "Derbent",
+                            Slug = "derbent"
+                        },
+                        new
+                        {
+                            Id = 1789,
+                            CityId = 42,
+                            Name = "Derebucak",
+                            Slug = "derebucak"
+                        },
+                        new
+                        {
+                            Id = 1285,
+                            CityId = 42,
+                            Name = "Doğanhisar",
+                            Slug = "doganhisar"
+                        },
+                        new
+                        {
+                            Id = 1920,
+                            CityId = 42,
+                            Name = "Emirgazi",
+                            Slug = "emirgazi"
+                        },
+                        new
+                        {
+                            Id = 1312,
+                            CityId = 42,
+                            Name = "Ereğli",
+                            Slug = "eregli"
+                        },
+                        new
+                        {
+                            Id = 1933,
+                            CityId = 42,
+                            Name = "Güneysınır",
+                            Slug = "guneysinir"
+                        },
+                        new
+                        {
+                            Id = 1375,
+                            CityId = 42,
+                            Name = "Hadim",
+                            Slug = "hadim"
+                        },
+                        new
+                        {
+                            Id = 1937,
+                            CityId = 42,
+                            Name = "Halkapınar",
+                            Slug = "halkapinar"
+                        },
+                        new
+                        {
+                            Id = 1804,
+                            CityId = 42,
+                            Name = "Hüyük",
+                            Slug = "huyuk"
+                        },
+                        new
+                        {
+                            Id = 1400,
+                            CityId = 42,
+                            Name = "Ilgın",
+                            Slug = "ilgin"
+                        },
+                        new
+                        {
+                            Id = 1422,
+                            CityId = 42,
+                            Name = "Kadınhanı",
+                            Slug = "kadinhani"
+                        },
+                        new
+                        {
+                            Id = 1441,
+                            CityId = 42,
+                            Name = "Karapınar",
+                            Slug = "karapinar"
+                        },
+                        new
+                        {
+                            Id = 1814,
+                            CityId = 42,
+                            Name = "Karatay",
+                            Slug = "karatay"
+                        },
+                        new
+                        {
+                            Id = 1491,
+                            CityId = 42,
+                            Name = "Kulu",
+                            Slug = "kulu"
+                        },
+                        new
+                        {
+                            Id = 1827,
+                            CityId = 42,
+                            Name = "Meram",
+                            Slug = "meram"
+                        },
+                        new
+                        {
+                            Id = 1598,
+                            CityId = 42,
+                            Name = "Sarayönü",
+                            Slug = "sarayonu"
+                        },
+                        new
+                        {
+                            Id = 1839,
+                            CityId = 42,
+                            Name = "Selçuklu",
+                            Slug = "selcuklu"
+                        },
+                        new
+                        {
+                            Id = 1617,
+                            CityId = 42,
+                            Name = "Seydişehir",
+                            Slug = "seydisehir"
+                        },
+                        new
+                        {
+                            Id = 1848,
+                            CityId = 42,
+                            Name = "Taşkent",
+                            Slug = "taskent"
+                        },
+                        new
+                        {
+                            Id = 1990,
+                            CityId = 42,
+                            Name = "Tuzlukçu",
+                            Slug = "tuzlukcu"
+                        },
+                        new
+                        {
+                            Id = 1994,
+                            CityId = 42,
+                            Name = "Yalıhüyük",
+                            Slug = "yalihuyuk"
+                        },
+                        new
+                        {
+                            Id = 1735,
+                            CityId = 42,
+                            Name = "Yunak",
+                            Slug = "yunak"
+                        },
+                        new
+                        {
+                            Id = 1132,
+                            CityId = 43,
+                            Name = "Altıntaş",
+                            Slug = "altintas"
+                        },
+                        new
+                        {
+                            Id = 1764,
+                            CityId = 43,
+                            Name = "Aslanapa",
+                            Slug = "aslanapa"
+                        },
+                        new
+                        {
+                            Id = 1898,
+                            CityId = 43,
+                            Name = "Çavdarhisar",
+                            Slug = "cavdarhisar"
+                        },
+                        new
+                        {
+                            Id = 1288,
+                            CityId = 43,
+                            Name = "Domaniç",
+                            Slug = "domanic"
+                        },
+                        new
+                        {
+                            Id = 1790,
+                            CityId = 43,
+                            Name = "Dumlupınar",
+                            Slug = "dumlupinar"
+                        },
+                        new
+                        {
+                            Id = 1304,
+                            CityId = 43,
+                            Name = "Emet",
+                            Slug = "emet"
+                        },
+                        new
+                        {
+                            Id = 1339,
+                            CityId = 43,
+                            Name = "Gediz",
+                            Slug = "gediz"
+                        },
+                        new
+                        {
+                            Id = 1802,
+                            CityId = 43,
+                            Name = "Hisarcık",
+                            Slug = "hisarcik"
+                        },
+                        new
+                        {
+                            Id = 1500,
+                            CityId = 43,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1979,
+                            CityId = 43,
+                            Name = "Pazarlar",
+                            Slug = "pazarlar"
+                        },
+                        new
+                        {
+                            Id = 1843,
+                            CityId = 43,
+                            Name = "Şaphane",
+                            Slug = "saphane"
+                        },
+                        new
+                        {
+                            Id = 1625,
+                            CityId = 43,
+                            Name = "Simav",
+                            Slug = "simav"
+                        },
+                        new
+                        {
+                            Id = 1671,
+                            CityId = 43,
+                            Name = "Tavşanlı",
+                            Slug = "tavsanli"
+                        },
+                        new
+                        {
+                            Id = 1114,
+                            CityId = 44,
+                            Name = "Akçadağ",
+                            Slug = "akcadag"
+                        },
+                        new
+                        {
+                            Id = 1143,
+                            CityId = 44,
+                            Name = "Arapgir",
+                            Slug = "arapgir"
+                        },
+                        new
+                        {
+                            Id = 1148,
+                            CityId = 44,
+                            Name = "Arguvan",
+                            Slug = "arguvan"
+                        },
+                        new
+                        {
+                            Id = 1772,
+                            CityId = 44,
+                            Name = "Battalgazi",
+                            Slug = "battalgazi"
+                        },
+                        new
+                        {
+                            Id = 1265,
+                            CityId = 44,
+                            Name = "Darende",
+                            Slug = "darende"
+                        },
+                        new
+                        {
+                            Id = 1286,
+                            CityId = 44,
+                            Name = "Doğanşehir",
+                            Slug = "dogansehir"
+                        },
+                        new
+                        {
+                            Id = 1914,
+                            CityId = 44,
+                            Name = "Doğanyol",
+                            Slug = "doganyol"
+                        },
+                        new
+                        {
+                            Id = 1390,
+                            CityId = 44,
+                            Name = "Hekimhan",
+                            Slug = "hekimhan"
+                        },
+                        new
+                        {
+                            Id = 1953,
+                            CityId = 44,
+                            Name = "Kale",
+                            Slug = "kale"
+                        },
+                        new
+                        {
+                            Id = 1969,
+                            CityId = 44,
+                            Name = "Kuluncak",
+                            Slug = "kuluncak"
+                        },
+                        new
+                        {
+                            Id = 1582,
+                            CityId = 44,
+                            Name = "Pütürge",
+                            Slug = "puturge"
+                        },
+                        new
+                        {
+                            Id = 1995,
+                            CityId = 44,
+                            Name = "Yazıhan",
+                            Slug = "yazihan"
+                        },
+                        new
+                        {
+                            Id = 1729,
+                            CityId = 44,
+                            Name = "Yeşilyurt",
+                            Slug = "yesilyurt"
+                        },
+                        new
+                        {
+                            Id = 1751,
+                            CityId = 45,
+                            Name = "Ahmetli",
+                            Slug = "ahmetli"
+                        },
+                        new
+                        {
+                            Id = 1118,
+                            CityId = 45,
+                            Name = "Akhisar",
+                            Slug = "akhisar"
+                        },
+                        new
+                        {
+                            Id = 1127,
+                            CityId = 45,
+                            Name = "Alaşehir",
+                            Slug = "alasehir"
+                        },
+                        new
+                        {
+                            Id = 1269,
+                            CityId = 45,
+                            Name = "Demirci",
+                            Slug = "demirci"
+                        },
+                        new
+                        {
+                            Id = 1793,
+                            CityId = 45,
+                            Name = "Gölmarmara",
+                            Slug = "golmarmara"
+                        },
+                        new
+                        {
+                            Id = 1362,
+                            CityId = 45,
+                            Name = "Gördes",
+                            Slug = "gordes"
+                        },
+                        new
+                        {
+                            Id = 1470,
+                            CityId = 45,
+                            Name = "Kırkağaç",
+                            Slug = "kirkagac"
+                        },
+                        new
+                        {
+                            Id = 1965,
+                            CityId = 45,
+                            Name = "Köprübaşı",
+                            Slug = "koprubasi"
+                        },
+                        new
+                        {
+                            Id = 1489,
+                            CityId = 45,
+                            Name = "Kula",
+                            Slug = "kula"
+                        },
+                        new
+                        {
+                            Id = 1590,
+                            CityId = 45,
+                            Name = "Salihli",
+                            Slug = "salihli"
+                        },
+                        new
+                        {
+                            Id = 1600,
+                            CityId = 45,
+                            Name = "Sarıgöl",
+                            Slug = "sarigol"
+                        },
+                        new
+                        {
+                            Id = 1606,
+                            CityId = 45,
+                            Name = "Saruhanlı",
+                            Slug = "saruhanli"
+                        },
+                        new
+                        {
+                            Id = 2086,
+                            CityId = 45,
+                            Name = "Şehzadeler",
+                            Slug = "sehzadeler"
+                        },
+                        new
+                        {
+                            Id = 1613,
+                            CityId = 45,
+                            Name = "Selendi",
+                            Slug = "selendi"
+                        },
+                        new
+                        {
+                            Id = 1634,
+                            CityId = 45,
+                            Name = "Soma",
+                            Slug = "soma"
+                        },
+                        new
+                        {
+                            Id = 1689,
+                            CityId = 45,
+                            Name = "Turgutlu",
+                            Slug = "turgutlu"
+                        },
+                        new
+                        {
+                            Id = 2087,
+                            CityId = 45,
+                            Name = "Yunusemre",
+                            Slug = "yunusemre"
+                        },
+                        new
+                        {
+                            Id = 1107,
+                            CityId = 46,
+                            Name = "Afşin",
+                            Slug = "afsin"
+                        },
+                        new
+                        {
+                            Id = 1136,
+                            CityId = 46,
+                            Name = "Andırın",
+                            Slug = "andirin"
+                        },
+                        new
+                        {
+                            Id = 1785,
+                            CityId = 46,
+                            Name = "Çağlayancerit",
+                            Slug = "caglayancerit"
+                        },
+                        new
+                        {
+                            Id = 2084,
+                            CityId = 46,
+                            Name = "Dulkadiroğlu",
+                            Slug = "dulkadiroglu"
+                        },
+                        new
+                        {
+                            Id = 1919,
+                            CityId = 46,
+                            Name = "Ekinözü",
+                            Slug = "ekinozu"
+                        },
+                        new
+                        {
+                            Id = 1299,
+                            CityId = 46,
+                            Name = "Elbistan",
+                            Slug = "elbistan"
+                        },
+                        new
+                        {
+                            Id = 1353,
+                            CityId = 46,
+                            Name = "Göksun",
+                            Slug = "goksun"
+                        },
+                        new
+                        {
+                            Id = 1975,
+                            CityId = 46,
+                            Name = "Nurhak",
+                            Slug = "nurhak"
+                        },
+                        new
+                        {
+                            Id = 2085,
+                            CityId = 46,
+                            Name = "Onikişubat",
+                            Slug = "onikisubat"
+                        },
+                        new
+                        {
+                            Id = 1570,
+                            CityId = 46,
+                            Name = "Pazarcık",
+                            Slug = "pazarcik"
+                        },
+                        new
+                        {
+                            Id = 1694,
+                            CityId = 46,
+                            Name = "Türkoğlu",
+                            Slug = "turkoglu"
+                        },
+                        new
+                        {
+                            Id = 2088,
+                            CityId = 47,
+                            Name = "Artuklu",
+                            Slug = "artuklu"
+                        },
+                        new
+                        {
+                            Id = 1787,
+                            CityId = 47,
+                            Name = "Dargeçit",
+                            Slug = "dargecit"
+                        },
+                        new
+                        {
+                            Id = 1273,
+                            CityId = 47,
+                            Name = "Derik",
+                            Slug = "derik"
+                        },
+                        new
+                        {
+                            Id = 1474,
+                            CityId = 47,
+                            Name = "Kızıltepe",
+                            Slug = "kiziltepe"
+                        },
+                        new
+                        {
+                            Id = 1519,
+                            CityId = 47,
+                            Name = "Mazıdağı",
+                            Slug = "mazidagi"
+                        },
+                        new
+                        {
+                            Id = 1526,
+                            CityId = 47,
+                            Name = "Midyat",
+                            Slug = "midyat"
+                        },
+                        new
+                        {
+                            Id = 1547,
+                            CityId = 47,
+                            Name = "Nusaybin",
+                            Slug = "nusaybin"
+                        },
+                        new
+                        {
+                            Id = 1564,
+                            CityId = 47,
+                            Name = "Ömerli",
+                            Slug = "omerli"
+                        },
+                        new
+                        {
+                            Id = 1609,
+                            CityId = 47,
+                            Name = "Savur",
+                            Slug = "savur"
+                        },
+                        new
+                        {
+                            Id = 2002,
+                            CityId = 47,
+                            Name = "Yeşilli",
+                            Slug = "yesilli"
+                        },
+                        new
+                        {
+                            Id = 1197,
+                            CityId = 48,
+                            Name = "Bodrum",
+                            Slug = "bodrum"
+                        },
+                        new
+                        {
+                            Id = 1742,
+                            CityId = 48,
+                            Name = "Dalaman",
+                            Slug = "dalaman"
+                        },
+                        new
+                        {
+                            Id = 1266,
+                            CityId = 48,
+                            Name = "Datça",
+                            Slug = "datca"
+                        },
+                        new
+                        {
+                            Id = 1331,
+                            CityId = 48,
+                            Name = "Fethiye",
+                            Slug = "fethiye"
+                        },
+                        new
+                        {
+                            Id = 1958,
+                            CityId = 48,
+                            Name = "Kavaklıdere",
+                            Slug = "kavaklidere"
+                        },
+                        new
+                        {
+                            Id = 1488,
+                            CityId = 48,
+                            Name = "Köyceğiz",
+                            Slug = "koycegiz"
+                        },
+                        new
+                        {
+                            Id = 1517,
+                            CityId = 48,
+                            Name = "Marmaris",
+                            Slug = "marmaris"
+                        },
+                        new
+                        {
+                            Id = 2089,
+                            CityId = 48,
+                            Name = "Menteşe",
+                            Slug = "mentese"
+                        },
+                        new
+                        {
+                            Id = 1528,
+                            CityId = 48,
+                            Name = "Milas",
+                            Slug = "milas"
+                        },
+                        new
+                        {
+                            Id = 1831,
+                            CityId = 48,
+                            Name = "Ortaca",
+                            Slug = "ortaca"
+                        },
+                        new
+                        {
+                            Id = 2090,
+                            CityId = 48,
+                            Name = "Seydikemer",
+                            Slug = "seydikemer"
+                        },
+                        new
+                        {
+                            Id = 1695,
+                            CityId = 48,
+                            Name = "Ula",
+                            Slug = "ula"
+                        },
+                        new
+                        {
+                            Id = 1719,
+                            CityId = 48,
+                            Name = "Yatağan",
+                            Slug = "yatagan"
+                        },
+                        new
+                        {
+                            Id = 1213,
+                            CityId = 49,
+                            Name = "Bulanık",
+                            Slug = "bulanik"
+                        },
+                        new
+                        {
+                            Id = 1801,
+                            CityId = 49,
+                            Name = "Hasköy",
+                            Slug = "haskoy"
+                        },
+                        new
+                        {
+                            Id = 1964,
+                            CityId = 49,
+                            Name = "Korkut",
+                            Slug = "korkut"
+                        },
+                        new
+                        {
+                            Id = 1510,
+                            CityId = 49,
+                            Name = "Malazgirt",
+                            Slug = "malazgirt"
+                        },
+                        new
+                        {
+                            Id = 1534,
+                            CityId = 49,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1711,
+                            CityId = 49,
+                            Name = "Varto",
+                            Slug = "varto"
+                        },
+                        new
+                        {
+                            Id = 1749,
+                            CityId = 50,
+                            Name = "Acıgöl",
+                            Slug = "acigol"
+                        },
+                        new
+                        {
+                            Id = 1155,
+                            CityId = 50,
+                            Name = "Avanos",
+                            Slug = "avanos"
+                        },
+                        new
+                        {
+                            Id = 1274,
+                            CityId = 50,
+                            Name = "Derinkuyu",
+                            Slug = "derinkuyu"
+                        },
+                        new
+                        {
+                            Id = 1367,
+                            CityId = 50,
+                            Name = "Gülşehir",
+                            Slug = "gulsehir"
+                        },
+                        new
+                        {
+                            Id = 1374,
+                            CityId = 50,
+                            Name = "Hacıbektaş",
+                            Slug = "hacibektas"
+                        },
+                        new
+                        {
+                            Id = 1485,
+                            CityId = 50,
+                            Name = "Kozaklı",
+                            Slug = "kozakli"
+                        },
+                        new
+                        {
+                            Id = 1543,
+                            CityId = 50,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1707,
+                            CityId = 50,
+                            Name = "Ürgüp",
+                            Slug = "urgup"
+                        },
+                        new
+                        {
+                            Id = 1876,
+                            CityId = 51,
+                            Name = "Altunhisar",
+                            Slug = "altunhisar"
+                        },
+                        new
+                        {
+                            Id = 1201,
+                            CityId = 51,
+                            Name = "Bor",
+                            Slug = "bor"
+                        },
+                        new
+                        {
+                            Id = 1225,
+                            CityId = 51,
+                            Name = "Çamardı",
+                            Slug = "camardi"
+                        },
+                        new
+                        {
+                            Id = 1904,
+                            CityId = 51,
+                            Name = "Çiftlik",
+                            Slug = "ciftlik"
+                        },
+                        new
+                        {
+                            Id = 1544,
+                            CityId = 51,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1700,
+                            CityId = 51,
+                            Name = "Ulukışla",
+                            Slug = "ulukisla"
+                        },
+                        new
+                        {
+                            Id = 1119,
+                            CityId = 52,
+                            Name = "Akkuş",
+                            Slug = "akkus"
+                        },
+                        new
+                        {
+                            Id = 2103,
+                            CityId = 52,
+                            Name = "Altınordu",
+                            Slug = "altinordu"
+                        },
+                        new
+                        {
+                            Id = 1158,
+                            CityId = 52,
+                            Name = "Aybastı",
+                            Slug = "aybasti"
+                        },
+                        new
+                        {
+                            Id = 1891,
+                            CityId = 52,
+                            Name = "Çamaş",
+                            Slug = "camas"
+                        },
+                        new
+                        {
+                            Id = 1897,
+                            CityId = 52,
+                            Name = "Çatalpınar",
+                            Slug = "catalpinar"
+                        },
+                        new
+                        {
+                            Id = 1900,
+                            CityId = 52,
+                            Name = "Çaybaşı",
+                            Slug = "caybasi"
+                        },
+                        new
+                        {
+                            Id = 1328,
+                            CityId = 52,
+                            Name = "Fatsa",
+                            Slug = "fatsa"
+                        },
+                        new
+                        {
+                            Id = 1358,
+                            CityId = 52,
+                            Name = "Gölköy",
+                            Slug = "golkoy"
+                        },
+                        new
+                        {
+                            Id = 1795,
+                            CityId = 52,
+                            Name = "Gülyalı",
+                            Slug = "gulyali"
+                        },
+                        new
+                        {
+                            Id = 1797,
+                            CityId = 52,
+                            Name = "Gürgentepe",
+                            Slug = "gurgentepe"
+                        },
+                        new
+                        {
+                            Id = 1947,
+                            CityId = 52,
+                            Name = "İkizce",
+                            Slug = "ikizce"
+                        },
+                        new
+                        {
+                            Id = 1950,
+                            CityId = 52,
+                            Name = "Kabadüz",
+                            Slug = "kabaduz"
+                        },
+                        new
+                        {
+                            Id = 1951,
+                            CityId = 52,
+                            Name = "Kabataş",
+                            Slug = "kabatas"
+                        },
+                        new
+                        {
+                            Id = 1482,
+                            CityId = 52,
+                            Name = "Korgan",
+                            Slug = "korgan"
+                        },
+                        new
+                        {
+                            Id = 1493,
+                            CityId = 52,
+                            Name = "Kumru",
+                            Slug = "kumru"
+                        },
+                        new
+                        {
+                            Id = 1525,
+                            CityId = 52,
+                            Name = "Mesudiye",
+                            Slug = "mesudiye"
+                        },
+                        new
+                        {
+                            Id = 1573,
+                            CityId = 52,
+                            Name = "Perşembe",
+                            Slug = "persembe"
+                        },
+                        new
+                        {
+                            Id = 1696,
+                            CityId = 52,
+                            Name = "Ulubey",
+                            Slug = "ulubey"
+                        },
+                        new
+                        {
+                            Id = 1706,
+                            CityId = 52,
+                            Name = "Ünye",
+                            Slug = "unye"
+                        },
+                        new
+                        {
+                            Id = 1146,
+                            CityId = 53,
+                            Name = "Ardeşen",
+                            Slug = "ardesen"
+                        },
+                        new
+                        {
+                            Id = 1228,
+                            CityId = 53,
+                            Name = "Çamlıhemşin",
+                            Slug = "camlihemsin"
+                        },
+                        new
+                        {
+                            Id = 1241,
+                            CityId = 53,
+                            Name = "Çayeli",
+                            Slug = "cayeli"
+                        },
+                        new
+                        {
+                            Id = 1908,
+                            CityId = 53,
+                            Name = "Derepazarı",
+                            Slug = "derepazari"
+                        },
+                        new
+                        {
+                            Id = 1332,
+                            CityId = 53,
+                            Name = "Fındıklı",
+                            Slug = "findikli"
+                        },
+                        new
+                        {
+                            Id = 1796,
+                            CityId = 53,
+                            Name = "Güneysu",
+                            Slug = "guneysu"
+                        },
+                        new
+                        {
+                            Id = 1943,
+                            CityId = 53,
+                            Name = "Hemşin",
+                            Slug = "hemsin"
+                        },
+                        new
+                        {
+                            Id = 1405,
+                            CityId = 53,
+                            Name = "İkizdere",
+                            Slug = "ikizdere"
+                        },
+                        new
+                        {
+                            Id = 1949,
+                            CityId = 53,
+                            Name = "İyidere",
+                            Slug = "iyidere"
+                        },
+                        new
+                        {
+                            Id = 1428,
+                            CityId = 53,
+                            Name = "Kalkandere",
+                            Slug = "kalkandere"
+                        },
+                        new
+                        {
+                            Id = 1586,
+                            CityId = 53,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1569,
+                            CityId = 53,
+                            Name = "Pazar",
+                            Slug = "pazar"
+                        },
+                        new
+                        {
+                            Id = 2068,
+                            CityId = 54,
+                            Name = "Adapazarı",
+                            Slug = "adapazari"
+                        },
+                        new
+                        {
+                            Id = 1123,
+                            CityId = 54,
+                            Name = "Akyazı",
+                            Slug = "akyazi"
+                        },
+                        new
+                        {
+                            Id = 2069,
+                            CityId = 54,
+                            Name = "Arifiye",
+                            Slug = "arifiye"
+                        },
+                        new
+                        {
+                            Id = 2070,
+                            CityId = 54,
+                            Name = "Erenler",
+                            Slug = "erenler"
+                        },
+                        new
+                        {
+                            Id = 1925,
+                            CityId = 54,
+                            Name = "Ferizli",
+                            Slug = "ferizli"
+                        },
+                        new
+                        {
+                            Id = 1351,
+                            CityId = 54,
+                            Name = "Geyve",
+                            Slug = "geyve"
+                        },
+                        new
+                        {
+                            Id = 1391,
+                            CityId = 54,
+                            Name = "Hendek",
+                            Slug = "hendek"
+                        },
+                        new
+                        {
+                            Id = 1955,
+                            CityId = 54,
+                            Name = "Karapürçek",
+                            Slug = "karapurcek"
+                        },
+                        new
+                        {
+                            Id = 1442,
+                            CityId = 54,
+                            Name = "Karasu",
+                            Slug = "karasu"
+                        },
+                        new
+                        {
+                            Id = 1453,
+                            CityId = 54,
+                            Name = "Kaynarca",
+                            Slug = "kaynarca"
+                        },
+                        new
+                        {
+                            Id = 1818,
+                            CityId = 54,
+                            Name = "Kocaali",
+                            Slug = "kocaali"
+                        },
+                        new
+                        {
+                            Id = 1833,
+                            CityId = 54,
+                            Name = "Pamukova",
+                            Slug = "pamukova"
+                        },
+                        new
+                        {
+                            Id = 1595,
+                            CityId = 54,
+                            Name = "Sapanca",
+                            Slug = "sapanca"
+                        },
+                        new
+                        {
+                            Id = 2071,
+                            CityId = 54,
+                            Name = "Serdivan",
+                            Slug = "serdivan"
+                        },
+                        new
+                        {
+                            Id = 1986,
+                            CityId = 54,
+                            Name = "Söğütlü",
+                            Slug = "sogutlu"
+                        },
+                        new
+                        {
+                            Id = 1847,
+                            CityId = 54,
+                            Name = "Taraklı",
+                            Slug = "tarakli"
+                        },
+                        new
+                        {
+                            Id = 1830,
+                            CityId = 55,
+                            Name = "19 Mayıs",
+                            Slug = "19-mayis"
+                        },
+                        new
+                        {
+                            Id = 1125,
+                            CityId = 55,
+                            Name = "Alaçam",
+                            Slug = "alacam"
+                        },
+                        new
+                        {
+                            Id = 1763,
+                            CityId = 55,
+                            Name = "Asarcık",
+                            Slug = "asarcik"
+                        },
+                        new
+                        {
+                            Id = 2072,
+                            CityId = 55,
+                            Name = "Atakum",
+                            Slug = "atakum"
+                        },
+                        new
+                        {
+                            Id = 1879,
+                            CityId = 55,
+                            Name = "Ayvacık",
+                            Slug = "ayvacik"
+                        },
+                        new
+                        {
+                            Id = 1164,
+                            CityId = 55,
+                            Name = "Bafra",
+                            Slug = "bafra"
+                        },
+                        new
+                        {
+                            Id = 2073,
+                            CityId = 55,
+                            Name = "Canik",
+                            Slug = "canik"
+                        },
+                        new
+                        {
+                            Id = 1234,
+                            CityId = 55,
+                            Name = "Çarşamba",
+                            Slug = "carsamba"
+                        },
+                        new
+                        {
+                            Id = 1386,
+                            CityId = 55,
+                            Name = "Havza",
+                            Slug = "havza"
+                        },
+                        new
+                        {
+                            Id = 2074,
+                            CityId = 55,
+                            Name = "İlkadım",
+                            Slug = "ilkadim"
+                        },
+                        new
+                        {
+                            Id = 1452,
+                            CityId = 55,
+                            Name = "Kavak",
+                            Slug = "kavak"
+                        },
+                        new
+                        {
+                            Id = 1501,
+                            CityId = 55,
+                            Name = "Ladik",
+                            Slug = "ladik"
+                        },
+                        new
+                        {
+                            Id = 1838,
+                            CityId = 55,
+                            Name = "Salıpazarı",
+                            Slug = "salipazari"
+                        },
+                        new
+                        {
+                            Id = 1849,
+                            CityId = 55,
+                            Name = "Tekkeköy",
+                            Slug = "tekkekoy"
+                        },
+                        new
+                        {
+                            Id = 1676,
+                            CityId = 55,
+                            Name = "Terme",
+                            Slug = "terme"
+                        },
+                        new
+                        {
+                            Id = 1712,
+                            CityId = 55,
+                            Name = "Vezirköprü",
+                            Slug = "vezirkopru"
+                        },
+                        new
+                        {
+                            Id = 1993,
+                            CityId = 55,
+                            Name = "Yakakent",
+                            Slug = "yakakent"
+                        },
+                        new
+                        {
+                            Id = 1179,
+                            CityId = 56,
+                            Name = "Baykan",
+                            Slug = "baykan"
+                        },
+                        new
+                        {
+                            Id = 1317,
+                            CityId = 56,
+                            Name = "Eruh",
+                            Slug = "eruh"
+                        },
+                        new
+                        {
+                            Id = 1495,
+                            CityId = 56,
+                            Name = "Kurtalan",
+                            Slug = "kurtalan"
+                        },
+                        new
+                        {
+                            Id = 1620,
+                            CityId = 56,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1575,
+                            CityId = 56,
+                            Name = "Pervari",
+                            Slug = "pervari"
+                        },
+                        new
+                        {
+                            Id = 1662,
+                            CityId = 56,
+                            Name = "Şirvan",
+                            Slug = "sirvan"
+                        },
+                        new
+                        {
+                            Id = 1878,
+                            CityId = 56,
+                            Name = "Tillo",
+                            Slug = "tillo"
+                        },
+                        new
+                        {
+                            Id = 1156,
+                            CityId = 57,
+                            Name = "Ayancık",
+                            Slug = "ayancik"
+                        },
+                        new
+                        {
+                            Id = 1204,
+                            CityId = 57,
+                            Name = "Boyabat",
+                            Slug = "boyabat"
+                        },
+                        new
+                        {
+                            Id = 1910,
+                            CityId = 57,
+                            Name = "Dikmen",
+                            Slug = "dikmen"
+                        },
+                        new
+                        {
+                            Id = 1290,
+                            CityId = 57,
+                            Name = "Durağan",
+                            Slug = "duragan"
+                        },
+                        new
+                        {
+                            Id = 1314,
+                            CityId = 57,
+                            Name = "Erfelek",
+                            Slug = "erfelek"
+                        },
+                        new
+                        {
+                            Id = 1349,
+                            CityId = 57,
+                            Name = "Gerze",
+                            Slug = "gerze"
+                        },
+                        new
+                        {
+                            Id = 1627,
+                            CityId = 57,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1981,
+                            CityId = 57,
+                            Name = "Saraydüzü",
+                            Slug = "sarayduzu"
+                        },
+                        new
+                        {
+                            Id = 1693,
+                            CityId = 57,
+                            Name = "Türkeli",
+                            Slug = "turkeli"
+                        },
+                        new
+                        {
+                            Id = 1870,
+                            CityId = 58,
+                            Name = "Akıncılar",
+                            Slug = "akincilar"
+                        },
+                        new
+                        {
+                            Id = 1875,
+                            CityId = 58,
+                            Name = "Altınyayla",
+                            Slug = "altinyayla"
+                        },
+                        new
+                        {
+                            Id = 1282,
+                            CityId = 58,
+                            Name = "Divriği",
+                            Slug = "divrigi"
+                        },
+                        new
+                        {
+                            Id = 1913,
+                            CityId = 58,
+                            Name = "Doğanşar",
+                            Slug = "dogansar"
+                        },
+                        new
+                        {
+                            Id = 1342,
+                            CityId = 58,
+                            Name = "Gemerek",
+                            Slug = "gemerek"
+                        },
+                        new
+                        {
+                            Id = 1927,
+                            CityId = 58,
+                            Name = "Gölova",
+                            Slug = "golova"
+                        },
+                        new
+                        {
+                            Id = 1373,
+                            CityId = 58,
+                            Name = "Gürün",
+                            Slug = "gurun"
+                        },
+                        new
+                        {
+                            Id = 1376,
+                            CityId = 58,
+                            Name = "Hafik",
+                            Slug = "hafik"
+                        },
+                        new
+                        {
+                            Id = 1407,
+                            CityId = 58,
+                            Name = "İmranlı",
+                            Slug = "imranli"
+                        },
+                        new
+                        {
+                            Id = 1431,
+                            CityId = 58,
+                            Name = "Kangal",
+                            Slug = "kangal"
+                        },
+                        new
+                        {
+                            Id = 1484,
+                            CityId = 58,
+                            Name = "Koyulhisar",
+                            Slug = "koyulhisar"
+                        },
+                        new
+                        {
+                            Id = 1628,
+                            CityId = 58,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1650,
+                            CityId = 58,
+                            Name = "Şarkışla",
+                            Slug = "sarkisla"
+                        },
+                        new
+                        {
+                            Id = 1646,
+                            CityId = 58,
+                            Name = "Suşehri",
+                            Slug = "susehri"
+                        },
+                        new
+                        {
+                            Id = 1991,
+                            CityId = 58,
+                            Name = "Ulaş",
+                            Slug = "ulas"
+                        },
+                        new
+                        {
+                            Id = 1731,
+                            CityId = 58,
+                            Name = "Yıldızeli",
+                            Slug = "yildizeli"
+                        },
+                        new
+                        {
+                            Id = 1738,
+                            CityId = 58,
+                            Name = "Zara",
+                            Slug = "zara"
+                        },
+                        new
+                        {
+                            Id = 1250,
+                            CityId = 59,
+                            Name = "Çerkezköy",
+                            Slug = "cerkezkoy"
+                        },
+                        new
+                        {
+                            Id = 1258,
+                            CityId = 59,
+                            Name = "Çorlu",
+                            Slug = "corlu"
+                        },
+                        new
+                        {
+                            Id = 2094,
+                            CityId = 59,
+                            Name = "Ergene",
+                            Slug = "ergene"
+                        },
+                        new
+                        {
+                            Id = 1388,
+                            CityId = 59,
+                            Name = "Hayrabolu",
+                            Slug = "hayrabolu"
+                        },
+                        new
+                        {
+                            Id = 2095,
+                            CityId = 59,
+                            Name = "Kapaklı",
+                            Slug = "kapakli"
+                        },
+                        new
+                        {
+                            Id = 1511,
+                            CityId = 59,
+                            Name = "Malkara",
+                            Slug = "malkara"
+                        },
+                        new
+                        {
+                            Id = 1825,
+                            CityId = 59,
+                            Name = "Marmaraereğlisi",
+                            Slug = "marmaraereglisi"
+                        },
+                        new
+                        {
+                            Id = 1538,
+                            CityId = 59,
+                            Name = "Muratlı",
+                            Slug = "muratli"
+                        },
+                        new
+                        {
+                            Id = 1596,
+                            CityId = 59,
+                            Name = "Saray",
+                            Slug = "saray"
+                        },
+                        new
+                        {
+                            Id = 1652,
+                            CityId = 59,
+                            Name = "Şarköy",
+                            Slug = "sarkoy"
+                        },
+                        new
+                        {
+                            Id = 2096,
+                            CityId = 59,
+                            Name = "Süleymanpaşa",
+                            Slug = "suleymanpasa"
+                        },
+                        new
+                        {
+                            Id = 1129,
+                            CityId = 60,
+                            Name = "Almus",
+                            Slug = "almus"
+                        },
+                        new
+                        {
+                            Id = 1151,
+                            CityId = 60,
+                            Name = "Artova",
+                            Slug = "artova"
+                        },
+                        new
+                        {
+                            Id = 1883,
+                            CityId = 60,
+                            Name = "Başçiftlik",
+                            Slug = "basciftlik"
+                        },
+                        new
+                        {
+                            Id = 1308,
+                            CityId = 60,
+                            Name = "Erbaa",
+                            Slug = "erbaa"
+                        },
+                        new
+                        {
+                            Id = 1679,
+                            CityId = 60,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1545,
+                            CityId = 60,
+                            Name = "Niksar",
+                            Slug = "niksar"
+                        },
+                        new
+                        {
+                            Id = 1834,
+                            CityId = 60,
+                            Name = "Pazar",
+                            Slug = "pazar"
+                        },
+                        new
+                        {
+                            Id = 1584,
+                            CityId = 60,
+                            Name = "Reşadiye",
+                            Slug = "resadiye"
+                        },
+                        new
+                        {
+                            Id = 1987,
+                            CityId = 60,
+                            Name = "Sulusaray",
+                            Slug = "sulusaray"
+                        },
+                        new
+                        {
+                            Id = 1690,
+                            CityId = 60,
+                            Name = "Turhal",
+                            Slug = "turhal"
+                        },
+                        new
+                        {
+                            Id = 1858,
+                            CityId = 60,
+                            Name = "Yeşilyurt",
+                            Slug = "yesilyurt"
+                        },
+                        new
+                        {
+                            Id = 1740,
+                            CityId = 60,
+                            Name = "Zile",
+                            Slug = "zile"
+                        },
+                        new
+                        {
+                            Id = 1113,
+                            CityId = 61,
+                            Name = "Akçaabat",
+                            Slug = "akcaabat"
+                        },
+                        new
+                        {
+                            Id = 1141,
+                            CityId = 61,
+                            Name = "Araklı",
+                            Slug = "arakli"
+                        },
+                        new
+                        {
+                            Id = 1150,
+                            CityId = 61,
+                            Name = "Arsin",
+                            Slug = "arsin"
+                        },
+                        new
+                        {
+                            Id = 1775,
+                            CityId = 61,
+                            Name = "Beşikdüzü",
+                            Slug = "besikduzu"
+                        },
+                        new
+                        {
+                            Id = 1896,
+                            CityId = 61,
+                            Name = "Çarşıbaşı",
+                            Slug = "carsibasi"
+                        },
+                        new
+                        {
+                            Id = 1244,
+                            CityId = 61,
+                            Name = "Çaykara",
+                            Slug = "caykara"
+                        },
+                        new
+                        {
+                            Id = 1909,
+                            CityId = 61,
+                            Name = "Dernekpazarı",
+                            Slug = "dernekpazari"
+                        },
+                        new
+                        {
+                            Id = 1917,
+                            CityId = 61,
+                            Name = "Düzköy",
+                            Slug = "duzkoy"
+                        },
+                        new
+                        {
+                            Id = 1942,
+                            CityId = 61,
+                            Name = "Hayrat",
+                            Slug = "hayrat"
+                        },
+                        new
+                        {
+                            Id = 1966,
+                            CityId = 61,
+                            Name = "Köprübaşı",
+                            Slug = "koprubasi"
+                        },
+                        new
+                        {
+                            Id = 1507,
+                            CityId = 61,
+                            Name = "Maçka",
+                            Slug = "macka"
+                        },
+                        new
+                        {
+                            Id = 1548,
+                            CityId = 61,
+                            Name = "Of",
+                            Slug = "of"
+                        },
+                        new
+                        {
+                            Id = 2097,
+                            CityId = 61,
+                            Name = "Ortahisar",
+                            Slug = "ortahisar"
+                        },
+                        new
+                        {
+                            Id = 1842,
+                            CityId = 61,
+                            Name = "Şalpazarı",
+                            Slug = "salpazari"
+                        },
+                        new
+                        {
+                            Id = 1647,
+                            CityId = 61,
+                            Name = "Sürmene",
+                            Slug = "surmene"
+                        },
+                        new
+                        {
+                            Id = 1681,
+                            CityId = 61,
+                            Name = "Tonya",
+                            Slug = "tonya"
+                        },
+                        new
+                        {
+                            Id = 1709,
+                            CityId = 61,
+                            Name = "Vakfıkebir",
+                            Slug = "vakfikebir"
+                        },
+                        new
+                        {
+                            Id = 1732,
+                            CityId = 61,
+                            Name = "Yomra",
+                            Slug = "yomra"
+                        },
+                        new
+                        {
+                            Id = 1247,
+                            CityId = 62,
+                            Name = "Çemişgezek",
+                            Slug = "cemisgezek"
+                        },
+                        new
+                        {
+                            Id = 1397,
+                            CityId = 62,
+                            Name = "Hozat",
+                            Slug = "hozat"
+                        },
+                        new
+                        {
+                            Id = 1518,
+                            CityId = 62,
+                            Name = "Mazgirt",
+                            Slug = "mazgirt"
+                        },
+                        new
+                        {
+                            Id = 1688,
+                            CityId = 62,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1541,
+                            CityId = 62,
+                            Name = "Nazımiye",
+                            Slug = "nazimiye"
+                        },
+                        new
+                        {
+                            Id = 1562,
+                            CityId = 62,
+                            Name = "Ovacık",
+                            Slug = "ovacik"
+                        },
+                        new
+                        {
+                            Id = 1574,
+                            CityId = 62,
+                            Name = "Pertek",
+                            Slug = "pertek"
+                        },
+                        new
+                        {
+                            Id = 1581,
+                            CityId = 62,
+                            Name = "Pülümür",
+                            Slug = "pulumur"
+                        },
+                        new
+                        {
+                            Id = 1115,
+                            CityId = 63,
+                            Name = "Akçakale",
+                            Slug = "akcakale"
+                        },
+                        new
+                        {
+                            Id = 1194,
+                            CityId = 63,
+                            Name = "Birecik",
+                            Slug = "birecik"
+                        },
+                        new
+                        {
+                            Id = 1209,
+                            CityId = 63,
+                            Name = "Bozova",
+                            Slug = "bozova"
+                        },
+                        new
+                        {
+                            Id = 1220,
+                            CityId = 63,
+                            Name = "Ceylanpınar",
+                            Slug = "ceylanpinar"
+                        },
+                        new
+                        {
+                            Id = 2091,
+                            CityId = 63,
+                            Name = "Eyyübiye",
+                            Slug = "eyyubiye"
+                        },
+                        new
+                        {
+                            Id = 1378,
+                            CityId = 63,
+                            Name = "Halfeti",
+                            Slug = "halfeti"
+                        },
+                        new
+                        {
+                            Id = 2092,
+                            CityId = 63,
+                            Name = "Haliliye",
+                            Slug = "haliliye"
+                        },
+                        new
+                        {
+                            Id = 1800,
+                            CityId = 63,
+                            Name = "Harran",
+                            Slug = "harran"
+                        },
+                        new
+                        {
+                            Id = 1393,
+                            CityId = 63,
+                            Name = "Hilvan",
+                            Slug = "hilvan"
+                        },
+                        new
+                        {
+                            Id = 2093,
+                            CityId = 63,
+                            Name = "Karaköprü",
+                            Slug = "karakopru"
+                        },
+                        new
+                        {
+                            Id = 1630,
+                            CityId = 63,
+                            Name = "Siverek",
+                            Slug = "siverek"
+                        },
+                        new
+                        {
+                            Id = 1643,
+                            CityId = 63,
+                            Name = "Suruç",
+                            Slug = "suruc"
+                        },
+                        new
+                        {
+                            Id = 1713,
+                            CityId = 63,
+                            Name = "Viranşehir",
+                            Slug = "viransehir"
+                        },
+                        new
+                        {
+                            Id = 1170,
+                            CityId = 64,
+                            Name = "Banaz",
+                            Slug = "banaz"
+                        },
+                        new
+                        {
+                            Id = 1323,
+                            CityId = 64,
+                            Name = "Eşme",
+                            Slug = "esme"
+                        },
+                        new
+                        {
+                            Id = 1436,
+                            CityId = 64,
+                            Name = "Karahallı",
+                            Slug = "karahalli"
+                        },
+                        new
+                        {
+                            Id = 1704,
+                            CityId = 64,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1629,
+                            CityId = 64,
+                            Name = "Sivaslı",
+                            Slug = "sivasli"
+                        },
+                        new
+                        {
+                            Id = 1697,
+                            CityId = 64,
+                            Name = "Ulubey",
+                            Slug = "ulubey"
+                        },
+                        new
+                        {
+                            Id = 1770,
+                            CityId = 65,
+                            Name = "Bahçesaray",
+                            Slug = "bahcesaray"
+                        },
+                        new
+                        {
+                            Id = 1175,
+                            CityId = 65,
+                            Name = "Başkale",
+                            Slug = "baskale"
+                        },
+                        new
+                        {
+                            Id = 1786,
+                            CityId = 65,
+                            Name = "Çaldıran",
+                            Slug = "caldiran"
+                        },
+                        new
+                        {
+                            Id = 1236,
+                            CityId = 65,
+                            Name = "Çatak",
+                            Slug = "catak"
+                        },
+                        new
+                        {
+                            Id = 1918,
+                            CityId = 65,
+                            Name = "Edremit",
+                            Slug = "edremit"
+                        },
+                        new
+                        {
+                            Id = 1309,
+                            CityId = 65,
+                            Name = "Erciş",
+                            Slug = "ercis"
+                        },
+                        new
+                        {
+                            Id = 1350,
+                            CityId = 65,
+                            Name = "Gevaş",
+                            Slug = "gevas"
+                        },
+                        new
+                        {
+                            Id = 1372,
+                            CityId = 65,
+                            Name = "Gürpınar",
+                            Slug = "gurpinar"
+                        },
+                        new
+                        {
+                            Id = 2098,
+                            CityId = 65,
+                            Name = "İpekyolu",
+                            Slug = "ipekyolu"
+                        },
+                        new
+                        {
+                            Id = 1533,
+                            CityId = 65,
+                            Name = "Muradiye",
+                            Slug = "muradiye"
+                        },
+                        new
+                        {
+                            Id = 1565,
+                            CityId = 65,
+                            Name = "Özalp",
+                            Slug = "ozalp"
+                        },
+                        new
+                        {
+                            Id = 1980,
+                            CityId = 65,
+                            Name = "Saray",
+                            Slug = "saray"
+                        },
+                        new
+                        {
+                            Id = 2099,
+                            CityId = 65,
+                            Name = "Tuşba",
+                            Slug = "tusba"
+                        },
+                        new
+                        {
+                            Id = 1117,
+                            CityId = 66,
+                            Name = "Akdağmadeni",
+                            Slug = "akdagmadeni"
+                        },
+                        new
+                        {
+                            Id = 1877,
+                            CityId = 66,
+                            Name = "Aydıncık",
+                            Slug = "aydincik"
+                        },
+                        new
+                        {
+                            Id = 1198,
+                            CityId = 66,
+                            Name = "Boğazlıyan",
+                            Slug = "bogazliyan"
+                        },
+                        new
+                        {
+                            Id = 1895,
+                            CityId = 66,
+                            Name = "Çandır",
+                            Slug = "candir"
+                        },
+                        new
+                        {
+                            Id = 1242,
+                            CityId = 66,
+                            Name = "Çayıralan",
+                            Slug = "cayiralan"
+                        },
+                        new
+                        {
+                            Id = 1245,
+                            CityId = 66,
+                            Name = "Çekerek",
+                            Slug = "cekerek"
+                        },
+                        new
+                        {
+                            Id = 1952,
+                            CityId = 66,
+                            Name = "Kadışehri",
+                            Slug = "kadisehri"
+                        },
+                        new
+                        {
+                            Id = 1733,
+                            CityId = 66,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1982,
+                            CityId = 66,
+                            Name = "Saraykent",
+                            Slug = "saraykent"
+                        },
+                        new
+                        {
+                            Id = 1602,
+                            CityId = 66,
+                            Name = "Sarıkaya",
+                            Slug = "sarikaya"
+                        },
+                        new
+                        {
+                            Id = 1655,
+                            CityId = 66,
+                            Name = "Şefaatli",
+                            Slug = "sefaatli"
+                        },
+                        new
+                        {
+                            Id = 1635,
+                            CityId = 66,
+                            Name = "Sorgun",
+                            Slug = "sorgun"
+                        },
+                        new
+                        {
+                            Id = 1998,
+                            CityId = 66,
+                            Name = "Yenifakılı",
+                            Slug = "yenifakili"
+                        },
+                        new
+                        {
+                            Id = 1726,
+                            CityId = 66,
+                            Name = "Yerköy",
+                            Slug = "yerkoy"
+                        },
+                        new
+                        {
+                            Id = 1758,
+                            CityId = 67,
+                            Name = "Alaplı",
+                            Slug = "alapli"
+                        },
+                        new
+                        {
+                            Id = 1240,
+                            CityId = 67,
+                            Name = "Çaycuma",
+                            Slug = "caycuma"
+                        },
+                        new
+                        {
+                            Id = 1276,
+                            CityId = 67,
+                            Name = "Devrek",
+                            Slug = "devrek"
+                        },
+                        new
+                        {
+                            Id = 1313,
+                            CityId = 67,
+                            Name = "Ereğli",
+                            Slug = "eregli"
+                        },
+                        new
+                        {
+                            Id = 1926,
+                            CityId = 67,
+                            Name = "Gökçebey",
+                            Slug = "gokcebey"
+                        },
+                        new
+                        {
+                            Id = 2100,
+                            CityId = 67,
+                            Name = "Kilimli",
+                            Slug = "kilimli"
+                        },
+                        new
+                        {
+                            Id = 2101,
+                            CityId = 67,
+                            Name = "Kozlu",
+                            Slug = "kozlu"
+                        },
+                        new
+                        {
+                            Id = 1741,
+                            CityId = 67,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1860,
+                            CityId = 68,
+                            Name = "Ağaçören",
+                            Slug = "agacoren"
+                        },
+                        new
+                        {
+                            Id = 1921,
+                            CityId = 68,
+                            Name = "Eskil",
+                            Slug = "eskil"
+                        },
+                        new
+                        {
+                            Id = 1932,
+                            CityId = 68,
+                            Name = "Gülağaç",
+                            Slug = "gulagac"
+                        },
+                        new
+                        {
+                            Id = 1861,
+                            CityId = 68,
+                            Name = "Güzelyurt",
+                            Slug = "guzelyurt"
+                        },
+                        new
+                        {
+                            Id = 1120,
+                            CityId = 68,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1557,
+                            CityId = 68,
+                            Name = "Ortaköy",
+                            Slug = "ortakoy"
+                        },
+                        new
+                        {
+                            Id = 1866,
+                            CityId = 68,
+                            Name = "Sarıyahşi",
+                            Slug = "sariyahsi"
+                        },
+                        new
+                        {
+                            Id = 2106,
+                            CityId = 68,
+                            Name = "Sultanhanı",
+                            Slug = "sultanhani"
+                        },
+                        new
+                        {
+                            Id = 1767,
+                            CityId = 69,
+                            Name = "Aydıntepe",
+                            Slug = "aydintepe"
+                        },
+                        new
+                        {
+                            Id = 1788,
+                            CityId = 69,
+                            Name = "Demirözü",
+                            Slug = "demirozu"
+                        },
+                        new
+                        {
+                            Id = 1176,
+                            CityId = 69,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1768,
+                            CityId = 70,
+                            Name = "Ayrancı",
+                            Slug = "ayranci"
+                        },
+                        new
+                        {
+                            Id = 1884,
+                            CityId = 70,
+                            Name = "Başyayla",
+                            Slug = "basyayla"
+                        },
+                        new
+                        {
+                            Id = 1316,
+                            CityId = 70,
+                            Name = "Ermenek",
+                            Slug = "ermenek"
+                        },
+                        new
+                        {
+                            Id = 1862,
+                            CityId = 70,
+                            Name = "Kazımkarabekir",
+                            Slug = "kazimkarabekir"
+                        },
+                        new
+                        {
+                            Id = 1439,
+                            CityId = 70,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1983,
+                            CityId = 70,
+                            Name = "Sarıveliler",
+                            Slug = "sariveliler"
+                        },
+                        new
+                        {
+                            Id = 1880,
+                            CityId = 71,
+                            Name = "Bahşılı",
+                            Slug = "bahsili"
+                        },
+                        new
+                        {
+                            Id = 1882,
+                            CityId = 71,
+                            Name = "Balışeyh",
+                            Slug = "baliseyh"
+                        },
+                        new
+                        {
+                            Id = 1901,
+                            CityId = 71,
+                            Name = "Çelebi",
+                            Slug = "celebi"
+                        },
+                        new
+                        {
+                            Id = 1268,
+                            CityId = 71,
+                            Name = "Delice",
+                            Slug = "delice"
+                        },
+                        new
+                        {
+                            Id = 1954,
+                            CityId = 71,
+                            Name = "Karakeçili",
+                            Slug = "karakecili"
+                        },
+                        new
+                        {
+                            Id = 1463,
+                            CityId = 71,
+                            Name = "Keskin",
+                            Slug = "keskin"
+                        },
+                        new
+                        {
+                            Id = 1469,
+                            CityId = 71,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1638,
+                            CityId = 71,
+                            Name = "Sulakyurt",
+                            Slug = "sulakyurt"
+                        },
+                        new
+                        {
+                            Id = 1992,
+                            CityId = 71,
+                            Name = "Yahşihan",
+                            Slug = "yahsihan"
+                        },
+                        new
+                        {
+                            Id = 1184,
+                            CityId = 72,
+                            Name = "Beşiri",
+                            Slug = "besiri"
+                        },
+                        new
+                        {
+                            Id = 1345,
+                            CityId = 72,
+                            Name = "Gercüş",
+                            Slug = "gercus"
+                        },
+                        new
+                        {
+                            Id = 1941,
+                            CityId = 72,
+                            Name = "Hasankeyf",
+                            Slug = "hasankeyf"
+                        },
+                        new
+                        {
+                            Id = 1487,
+                            CityId = 72,
+                            Name = "Kozluk",
+                            Slug = "kozluk"
+                        },
+                        new
+                        {
+                            Id = 1174,
+                            CityId = 72,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1607,
+                            CityId = 72,
+                            Name = "Sason",
+                            Slug = "sason"
+                        },
+                        new
+                        {
+                            Id = 1189,
+                            CityId = 73,
+                            Name = "Beytüşşebap",
+                            Slug = "beytussebap"
+                        },
+                        new
+                        {
+                            Id = 1223,
+                            CityId = 73,
+                            Name = "Cizre",
+                            Slug = "cizre"
+                        },
+                        new
+                        {
+                            Id = 1931,
+                            CityId = 73,
+                            Name = "Güçlükonak",
+                            Slug = "guclukonak"
+                        },
+                        new
+                        {
+                            Id = 1403,
+                            CityId = 73,
+                            Name = "İdil",
+                            Slug = "idil"
+                        },
+                        new
+                        {
+                            Id = 1661,
+                            CityId = 73,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1623,
+                            CityId = 73,
+                            Name = "Silopi",
+                            Slug = "silopi"
+                        },
+                        new
+                        {
+                            Id = 1698,
+                            CityId = 73,
+                            Name = "Uludere",
+                            Slug = "uludere"
+                        },
+                        new
+                        {
+                            Id = 1761,
+                            CityId = 74,
+                            Name = "Amasra",
+                            Slug = "amasra"
+                        },
+                        new
+                        {
+                            Id = 1496,
+                            CityId = 74,
+                            Name = "Kurucaşile",
+                            Slug = "kurucasile"
+                        },
+                        new
+                        {
+                            Id = 1172,
+                            CityId = 74,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1701,
+                            CityId = 74,
+                            Name = "Ulus",
+                            Slug = "ulus"
+                        },
+                        new
+                        {
+                            Id = 1252,
+                            CityId = 75,
+                            Name = "Çıldır",
+                            Slug = "cildir"
+                        },
+                        new
+                        {
+                            Id = 2008,
+                            CityId = 75,
+                            Name = "Damal",
+                            Slug = "damal"
+                        },
+                        new
+                        {
+                            Id = 1356,
+                            CityId = 75,
+                            Name = "Göle",
+                            Slug = "gole"
+                        },
+                        new
+                        {
+                            Id = 1380,
+                            CityId = 75,
+                            Name = "Hanak",
+                            Slug = "hanak"
+                        },
+                        new
+                        {
+                            Id = 1144,
+                            CityId = 75,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1579,
+                            CityId = 75,
+                            Name = "Posof",
+                            Slug = "posof"
+                        },
+                        new
+                        {
+                            Id = 1142,
+                            CityId = 76,
+                            Name = "Aralık",
+                            Slug = "aralik"
+                        },
+                        new
+                        {
+                            Id = 2011,
+                            CityId = 76,
+                            Name = "Karakoyunlu",
+                            Slug = "karakoyunlu"
+                        },
+                        new
+                        {
+                            Id = 1398,
+                            CityId = 76,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1692,
+                            CityId = 76,
+                            Name = "Tuzluca",
+                            Slug = "tuzluca"
+                        },
+                        new
+                        {
+                            Id = 2019,
+                            CityId = 77,
+                            Name = "Altınova",
+                            Slug = "altinova"
+                        },
+                        new
+                        {
+                            Id = 2020,
+                            CityId = 77,
+                            Name = "Armutlu",
+                            Slug = "armutlu"
+                        },
+                        new
+                        {
+                            Id = 2022,
+                            CityId = 77,
+                            Name = "Çiftlikköy",
+                            Slug = "ciftlikkoy"
+                        },
+                        new
+                        {
+                            Id = 2021,
+                            CityId = 77,
+                            Name = "Çınarcık",
+                            Slug = "cinarcik"
+                        },
+                        new
+                        {
+                            Id = 1716,
+                            CityId = 77,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 2026,
+                            CityId = 77,
+                            Name = "Termal",
+                            Slug = "termal"
+                        },
+                        new
+                        {
+                            Id = 1296,
+                            CityId = 78,
+                            Name = "Eflani",
+                            Slug = "eflani"
+                        },
+                        new
+                        {
+                            Id = 1321,
+                            CityId = 78,
+                            Name = "Eskipazar",
+                            Slug = "eskipazar"
+                        },
+                        new
+                        {
+                            Id = 1433,
+                            CityId = 78,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1561,
+                            CityId = 78,
+                            Name = "Ovacık",
+                            Slug = "ovacik"
+                        },
+                        new
+                        {
+                            Id = 1587,
+                            CityId = 78,
+                            Name = "Safranbolu",
+                            Slug = "safranbolu"
+                        },
+                        new
+                        {
+                            Id = 1856,
+                            CityId = 78,
+                            Name = "Yenice",
+                            Slug = "yenice"
+                        },
+                        new
+                        {
+                            Id = 2023,
+                            CityId = 79,
+                            Name = "Elbeyli",
+                            Slug = "elbeyli"
+                        },
+                        new
+                        {
+                            Id = 1476,
+                            CityId = 79,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 2024,
+                            CityId = 79,
+                            Name = "Musabeyli",
+                            Slug = "musabeyli"
+                        },
+                        new
+                        {
+                            Id = 2025,
+                            CityId = 79,
+                            Name = "Polateli",
+                            Slug = "polateli"
+                        },
+                        new
+                        {
+                            Id = 1165,
+                            CityId = 80,
+                            Name = "Bahçe",
+                            Slug = "bahce"
+                        },
+                        new
+                        {
+                            Id = 1743,
+                            CityId = 80,
+                            Name = "Düziçi",
+                            Slug = "duzici"
+                        },
+                        new
+                        {
+                            Id = 2027,
+                            CityId = 80,
+                            Name = "Hasanbeyli",
+                            Slug = "hasanbeyli"
+                        },
+                        new
+                        {
+                            Id = 1423,
+                            CityId = 80,
+                            Name = "Kadirli",
+                            Slug = "kadirli"
+                        },
+                        new
+                        {
+                            Id = 1560,
+                            CityId = 80,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 2028,
+                            CityId = 80,
+                            Name = "Sumbas",
+                            Slug = "sumbas"
+                        },
+                        new
+                        {
+                            Id = 2029,
+                            CityId = 80,
+                            Name = "Toprakkale",
+                            Slug = "toprakkale"
+                        },
+                        new
+                        {
+                            Id = 1116,
+                            CityId = 81,
+                            Name = "Akçakoca",
+                            Slug = "akcakoca"
+                        },
+                        new
+                        {
+                            Id = 1905,
+                            CityId = 81,
+                            Name = "Çilimli",
+                            Slug = "cilimli"
+                        },
+                        new
+                        {
+                            Id = 1784,
+                            CityId = 81,
+                            Name = "Cumayeri",
+                            Slug = "cumayeri"
+                        },
+                        new
+                        {
+                            Id = 1794,
+                            CityId = 81,
+                            Name = "Gölyaka",
+                            Slug = "golyaka"
+                        },
+                        new
+                        {
+                            Id = 2017,
+                            CityId = 81,
+                            Name = "Gümüşova",
+                            Slug = "gumusova"
+                        },
+                        new
+                        {
+                            Id = 2031,
+                            CityId = 81,
+                            Name = "Kaynaşlı",
+                            Slug = "kaynasli"
+                        },
+                        new
+                        {
+                            Id = 1292,
+                            CityId = 81,
+                            Name = "Merkez",
+                            Slug = "merkez"
+                        },
+                        new
+                        {
+                            Id = 1730,
+                            CityId = 81,
+                            Name = "Yığılca",
+                            Slug = "yigilca"
+                        });
                 });
 
             modelBuilder.Entity("YGKobim.Domain.Users.User", b =>

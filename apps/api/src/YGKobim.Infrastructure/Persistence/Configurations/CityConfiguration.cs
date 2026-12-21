@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using YGKobim.Domain.Locations;
+using YGKobim.Infrastructure.Persistence.Seed;
 
 namespace YGKobim.Infrastructure.Persistence.Configurations;
 
@@ -19,5 +20,7 @@ internal sealed class CityConfiguration : IEntityTypeConfiguration<City>
             .HasMaxLength(LocationConstraints.SlugMaxLength)
             .IsRequired();
         builder.HasIndex(c => c.Slug).IsUnique();
+
+        builder.HasData(CitySeed.Data);
     }
 }
