@@ -11,7 +11,7 @@ public static class AuthEndpoints
 {
     public static IEndpointRouteBuilder MapAuthEndpoints(this IEndpointRouteBuilder app)
     {
-        var group = app.MapGroup("/api/auth").WithTags("Auth");
+        var group = app.MapGroup("/auth").WithTags("Auth");
 
         group.MapPost("/register", RegisterAsync).RequireRateLimiting(RateLimitPolicies.Auth);
         group.MapPost("/login", LoginAsync).RequireRateLimiting(RateLimitPolicies.Auth);
@@ -35,7 +35,7 @@ public static class AuthEndpoints
         }
 
         SessionCookie.Append(http.Response, result.Value);
-        return TypedResults.Created("/api/auth/me", result.Value.User);
+        return TypedResults.Created("/api/v1/auth/me", result.Value.User);
     }
 
     private static async Task<IResult> LoginAsync(

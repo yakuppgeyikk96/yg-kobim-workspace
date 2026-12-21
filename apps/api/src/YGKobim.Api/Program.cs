@@ -36,6 +36,9 @@ app.UseAuthentication();
 app.UseAuthorization();
 app.UseRateLimiter();
 
-app.MapAuthEndpoints();
+var api = app.MapGroup("/api");
+
+var v1 = api.MapGroup("/v1");
+v1.MapAuthEndpoints();
 
 app.Run();

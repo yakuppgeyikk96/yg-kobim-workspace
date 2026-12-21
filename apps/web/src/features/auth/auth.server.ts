@@ -26,7 +26,7 @@ export const getCurrentUser = cache(async (): Promise<User | null> => {
   }
 
   try {
-    return await serverFetch<User>("/api/auth/me");
+    return await serverFetch<User>("/api/v1/auth/me");
   } catch (error) {
     if (error instanceof ApiError && error.status === 401) {
       return null;
