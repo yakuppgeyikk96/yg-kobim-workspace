@@ -18,5 +18,17 @@ services:
       timeout: 3s
       retries: 10
 
+  # Local development only: web UI for browsing the database.
+  adminer:
+    image: adminer:5
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ADMINER_DEFAULT_SERVER: postgres
+    ports:
+      - "127.0.0.1:8080:8080"
+
 volumes:
   postgres-data:
