@@ -10,11 +10,15 @@ public static class ValidationResultExtensions
     public static Error ToError(this ValidationResult result)
     {
         var errors = result.Errors
-            .GroupBy(failure => JsonNamingPolicy.CamelCase.ConvertName(failure.PropertyName))
+            .GroupBy(failure => ToCamelCasePath(failure.PropertyName))
             .ToDictionary(
                 group => group.Key,
                 group => group.Select(failure => failure.ErrorMessage).ToArray());
 
         return Error.Validation(errors);
     }
+
+    // Converts each segment, so nested fields match the JSON: "Address.CityId" -> "address.cityId".
+    private static string ToCamelCasePath(string propertyName) =>
+        string.Join('.', propertyName.Split('.').Select(JsonNamingPolicy.CamelCase.ConvertName));
 }

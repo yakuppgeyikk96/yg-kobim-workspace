@@ -25,6 +25,9 @@ public static class DependencyInjection
         services.AddScoped<IUnitOfWork, UnitOfWork>();
         services.AddScoped<IUserRepository, UserRepository>();
         services.AddScoped<IUserSessionRepository, UserSessionRepository>();
+        services.AddScoped<IBusinessRepository, BusinessRepository>();
+        services.AddScoped<ICategoryRepository, CategoryRepository>();
+        services.AddScoped<IDistrictRepository, DistrictRepository>();
 
         services.AddSingleton<Application.Abstractions.Security.IPasswordHasher, PasswordHasher>();
         services.AddSingleton<ISessionTokenService, SessionTokenService>();
