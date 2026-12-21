@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using YGKobim.Domain.Categories;
+using YGKobim.Infrastructure.Persistence.Seed;
 
 namespace YGKobim.Infrastructure.Persistence.Configurations;
 
@@ -23,5 +24,7 @@ internal sealed class CategoryConfiguration : IEntityTypeConfiguration<Category>
             .WithMany()
             .HasForeignKey(c => c.ParentId)
             .OnDelete(DeleteBehavior.Restrict);
+
+        builder.HasData(CategorySeed.Data);
     }
 }

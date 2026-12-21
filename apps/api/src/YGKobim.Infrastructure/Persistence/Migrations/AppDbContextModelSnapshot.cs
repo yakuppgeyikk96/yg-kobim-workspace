@@ -212,6 +212,308 @@ namespace YGKobim.Infrastructure.Persistence.Migrations
                         .HasDatabaseName("ix_categories_slug");
 
                     b.ToTable("categories", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Güzellik & Bakım",
+                            Slug = "guzellik-ve-bakim"
+                        },
+                        new
+                        {
+                            Id = 101,
+                            Name = "Kadın Kuaförü",
+                            ParentId = 1,
+                            Slug = "kadin-kuaforu"
+                        },
+                        new
+                        {
+                            Id = 102,
+                            Name = "Erkek Kuaförü",
+                            ParentId = 1,
+                            Slug = "erkek-kuaforu"
+                        },
+                        new
+                        {
+                            Id = 103,
+                            Name = "Güzellik Salonu",
+                            ParentId = 1,
+                            Slug = "guzellik-salonu"
+                        },
+                        new
+                        {
+                            Id = 104,
+                            Name = "Tırnak Salonu",
+                            ParentId = 1,
+                            Slug = "tirnak-salonu"
+                        },
+                        new
+                        {
+                            Id = 105,
+                            Name = "Spa & Masaj",
+                            ParentId = 1,
+                            Slug = "spa-ve-masaj"
+                        },
+                        new
+                        {
+                            Id = 106,
+                            Name = "Hamam",
+                            ParentId = 1,
+                            Slug = "hamam"
+                        },
+                        new
+                        {
+                            Id = 107,
+                            Name = "Dövme & Piercing",
+                            ParentId = 1,
+                            Slug = "dovme-ve-piercing"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Sağlık",
+                            Slug = "saglik"
+                        },
+                        new
+                        {
+                            Id = 201,
+                            Name = "Diş Kliniği",
+                            ParentId = 2,
+                            Slug = "dis-klinigi"
+                        },
+                        new
+                        {
+                            Id = 202,
+                            Name = "Diyetisyen",
+                            ParentId = 2,
+                            Slug = "diyetisyen"
+                        },
+                        new
+                        {
+                            Id = 203,
+                            Name = "Psikolog",
+                            ParentId = 2,
+                            Slug = "psikolog"
+                        },
+                        new
+                        {
+                            Id = 204,
+                            Name = "Fizyoterapist",
+                            ParentId = 2,
+                            Slug = "fizyoterapist"
+                        },
+                        new
+                        {
+                            Id = 205,
+                            Name = "Muayenehane",
+                            ParentId = 2,
+                            Slug = "muayenehane"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Spor & Fitness",
+                            Slug = "spor-ve-fitness"
+                        },
+                        new
+                        {
+                            Id = 301,
+                            Name = "Spor Salonu",
+                            ParentId = 3,
+                            Slug = "spor-salonu"
+                        },
+                        new
+                        {
+                            Id = 302,
+                            Name = "Pilates Stüdyosu",
+                            ParentId = 3,
+                            Slug = "pilates-studyosu"
+                        },
+                        new
+                        {
+                            Id = 303,
+                            Name = "Yoga Stüdyosu",
+                            ParentId = 3,
+                            Slug = "yoga-studyosu"
+                        },
+                        new
+                        {
+                            Id = 304,
+                            Name = "Kişisel Antrenör",
+                            ParentId = 3,
+                            Slug = "kisisel-antrenor"
+                        },
+                        new
+                        {
+                            Id = 305,
+                            Name = "Halı Saha",
+                            ParentId = 3,
+                            Slug = "hali-saha"
+                        },
+                        new
+                        {
+                            Id = 306,
+                            Name = "Tenis Kortu",
+                            ParentId = 3,
+                            Slug = "tenis-kortu"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Eğitim & Kurs",
+                            Slug = "egitim-ve-kurs"
+                        },
+                        new
+                        {
+                            Id = 401,
+                            Name = "Özel Ders",
+                            ParentId = 4,
+                            Slug = "ozel-ders"
+                        },
+                        new
+                        {
+                            Id = 402,
+                            Name = "Dil Kursu",
+                            ParentId = 4,
+                            Slug = "dil-kursu"
+                        },
+                        new
+                        {
+                            Id = 403,
+                            Name = "Müzik Kursu",
+                            ParentId = 4,
+                            Slug = "muzik-kursu"
+                        },
+                        new
+                        {
+                            Id = 404,
+                            Name = "Dans Kursu",
+                            ParentId = 4,
+                            Slug = "dans-kursu"
+                        },
+                        new
+                        {
+                            Id = 405,
+                            Name = "Sürücü Kursu",
+                            ParentId = 4,
+                            Slug = "surucu-kursu"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Evcil Hayvan",
+                            Slug = "evcil-hayvan"
+                        },
+                        new
+                        {
+                            Id = 501,
+                            Name = "Veteriner",
+                            ParentId = 5,
+                            Slug = "veteriner"
+                        },
+                        new
+                        {
+                            Id = 502,
+                            Name = "Pet Kuaförü",
+                            ParentId = 5,
+                            Slug = "pet-kuaforu"
+                        },
+                        new
+                        {
+                            Id = 503,
+                            Name = "Köpek Eğitmeni",
+                            ParentId = 5,
+                            Slug = "kopek-egitmeni"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Araç Bakım",
+                            Slug = "arac-bakim"
+                        },
+                        new
+                        {
+                            Id = 601,
+                            Name = "Oto Servis",
+                            ParentId = 6,
+                            Slug = "oto-servis"
+                        },
+                        new
+                        {
+                            Id = 602,
+                            Name = "Oto Yıkama",
+                            ParentId = 6,
+                            Slug = "oto-yikama"
+                        },
+                        new
+                        {
+                            Id = 603,
+                            Name = "Lastik & Rot Balans",
+                            ParentId = 6,
+                            Slug = "lastik-ve-rot-balans"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Name = "Danışmanlık",
+                            Slug = "danismanlik"
+                        },
+                        new
+                        {
+                            Id = 701,
+                            Name = "Avukat",
+                            ParentId = 7,
+                            Slug = "avukat"
+                        },
+                        new
+                        {
+                            Id = 702,
+                            Name = "Mali Müşavir",
+                            ParentId = 7,
+                            Slug = "mali-musavir"
+                        },
+                        new
+                        {
+                            Id = 703,
+                            Name = "Yaşam & Kariyer Koçu",
+                            ParentId = 7,
+                            Slug = "yasam-ve-kariyer-kocu"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Name = "Stüdyo & Etkinlik",
+                            Slug = "studyo-ve-etkinlik"
+                        },
+                        new
+                        {
+                            Id = 801,
+                            Name = "Fotoğraf Stüdyosu",
+                            ParentId = 8,
+                            Slug = "fotograf-studyosu"
+                        },
+                        new
+                        {
+                            Id = 802,
+                            Name = "Müzik Stüdyosu",
+                            ParentId = 8,
+                            Slug = "muzik-studyosu"
+                        },
+                        new
+                        {
+                            Id = 803,
+                            Name = "Toplantı Salonu",
+                            ParentId = 8,
+                            Slug = "toplanti-salonu"
+                        },
+                        new
+                        {
+                            Id = 804,
+                            Name = "Kaçış Oyunu",
+                            ParentId = 8,
+                            Slug = "kacis-oyunu"
+                        });
                 });
 
             modelBuilder.Entity("YGKobim.Domain.Locations.City", b =>
